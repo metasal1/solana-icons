@@ -2,12 +2,8 @@
 
 import { useState, useMemo } from 'react';
 import { IconGrid } from './IconGrid';
-
-interface Icon {
-  name: string;
-  category: string;
-  path: string;
-}
+import type { Icon } from '../lib/icon';
+import { categoryLabel } from '../lib/category-label';
 
 interface SearchHeaderProps {
   icons: Icon[];
@@ -102,13 +98,13 @@ export function SearchHeader({ icons, categories }: SearchHeaderProps) {
                 <button
                   key={category}
                   onClick={() => setSelectedCategory(category)}
-                  className={`px-4 py-2 rounded-lg text-sm transition capitalize ${
+                  className={`px-4 py-2 rounded-lg text-sm transition ${
                     selectedCategory === category
                       ? 'bg-purple-600 text-white'
                       : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700'
                   }`}
                 >
-                  {category} ({count})
+                  {categoryLabel(category)} ({count})
                 </button>
               );
             })}
@@ -127,7 +123,7 @@ export function SearchHeader({ icons, categories }: SearchHeaderProps) {
           <>
             <p className="text-gray-600 dark:text-gray-400 text-sm mb-6">
               {iconCount} {iconCount === 1 ? 'icon' : 'icons'}
-              {selectedCategory && ` in ${selectedCategory}`}
+              {selectedCategory && ` in ${categoryLabel(selectedCategory)}`}
               {search && ` matching "${search}"`}
             </p>
             <IconGrid icons={filteredIcons} />

@@ -41,10 +41,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/images/opengraph.png?v=4",
+        url: "/images/opengraph.png?v=5",
         width: 1200,
         height: 630,
-        alt: "Solana Icons — Phantom Jupiter BONK pump.fun Backpack Solflare FOMO",
+        alt: `Solana Icons — ${iconCount} free SVG & PNG logos (Phantom, Jupiter, BONK, pump.fun, Solflare, Backpack)`,
         type: "image/png",
       },
     ],
@@ -56,10 +56,10 @@ export const metadata: Metadata = {
       `Phantom, Jupiter, BONK, pump.fun, Backpack, Solflare, FOMO and ${iconCount} ecosystem logos.`,
     images: [
       {
-        url: "/images/opengraph.png?v=4",
+        url: "/images/opengraph.png?v=5",
         width: 1200,
         height: 630,
-        alt: "Solana Icons — Phantom Jupiter BONK pump.fun Backpack Solflare FOMO",
+        alt: `Solana Icons — ${iconCount} free SVG & PNG logos (Phantom, Jupiter, BONK, pump.fun, Solflare, Backpack)`,
       },
     ],
   },

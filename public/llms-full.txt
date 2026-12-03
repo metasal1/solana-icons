@@ -8,7 +8,7 @@ Open-source icon library for Solana projects. Free SVG and PNG downloads. MIT li
 - Worker: `solana-icons` · https://solana-icons.gm-4e8.workers.dev
 - Package: npm `solana-icons`
 - Repo: https://github.com/metasal1/solana-icons
-- 611 unique icons · 11 categories
+- 610 unique icons · 11 categories
 
 ## Notable logos
 
@@ -30,7 +30,7 @@ Also: Alchemy, QuickNode, Stripe, Circle, Metaplex, Tensor, Drift, Jito, Sanctum
 
 ## Categories
 
-brand, core, dexes, gaming, infrastructure, nft, payments, platforms, protocols, social, wallets
+Brand, Core, DEXes, Gaming, Infrastructure, NFT, Payments, Platforms, Protocols, Social, Wallets
 
 ## Features
 

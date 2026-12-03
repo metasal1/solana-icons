@@ -1,0 +1,1931 @@
+{
+  "brand/kingmade-by-solana": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "brand/opos-color": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "brand/opos-white": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "brand/powered-by-color": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "brand/powered-by-white": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "brand/stacked-white": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "core/native-stake": {
+    "url": "https://solana.com"
+  },
+  "core/solana": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "core/solanamobile": {
+    "url": "https://solanamobile.com/"
+  },
+  "dexes/1inch": {
+    "url": "https://1inch.com/"
+  },
+  "dexes/aldrin": {
+    "url": "https://x.com/Aldrin_Exchange"
+  },
+  "dexes/bonkfun": {
+    "url": "https://bonk.fun/"
+  },
+  "dexes/byreal": {
+    "url": "https://www.byreal.io/"
+  },
+  "dexes/cropper": {
+    "url": "https://cropper.finance"
+  },
+  "dexes/fluxbeam": {
+    "url": "https://fluxbeam.xyz/"
+  },
+  "dexes/gamma": {
+    "url": "https://gma.fi/"
+  },
+  "dexes/goosefx": {
+    "url": "https://www.goosefx.io"
+  },
+  "dexes/hadeswap": {
+    "url": "https://www.hadeswap.com/"
+  },
+  "dexes/invariant": {
+    "url": "https://invariant.app/"
+  },
+  "dexes/jup": {
+    "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+  },
+  "dexes/jupiter": {
+    "url": "https://jup.ag/"
+  },
+  "dexes/jupiter-exchange": {
+    "url": "https://jup.ag/"
+  },
+  "dexes/jupiter-pm": {
+    "url": "https://jup.ag/prediction"
+  },
+  "dexes/lifinity": {
+    "url": "https://lifinity.io/"
+  },
+  "dexes/meteora": {
+    "url": "https://meteora.ag/"
+  },
+  "dexes/orca": {
+    "url": "https://www.orca.so/"
+  },
+  "dexes/pancakeswap": {
+    "url": "https://solana.pancakeswap.finance/"
+  },
+  "dexes/paraswap": {
+    "url": "https://paraswap.io/"
+  },
+  "dexes/phoenix": {
+    "url": "https://www.phoenix.trade/"
+  },
+  "dexes/pump-fun": {
+    "url": "https://pump.fun"
+  },
+  "dexes/pumpfun": {
+    "url": "https://pump.fun/board"
+  },
+  "dexes/pumpswap": {
+    "url": "https://swap.pump.fun/"
+  },
+  "dexes/raydium": {
+    "url": "https://raydium.io/"
+  },
+  "dexes/saber": {
+    "url": "https://claim.saberdao.so/"
+  },
+  "dexes/stabble": {
+    "url": "https://app.stabble.org/"
+  },
+  "dexes/symmetry": {
+    "url": "https://www.symmetry.fi/"
+  },
+  "dexes/tensor": {
+    "url": "https://www.tensor.trade/"
+  },
+  "dexes/titan": {
+    "url": "https://titan.exchange/"
+  },
+  "dexes/whalesmarket": {
+    "url": "https://app.whales.market/"
+  },
+  "gaming/aurory": {
+    "url": "https://app.aurory.io"
+  },
+  "gaming/degenapeacademy": {
+    "url": "https://www.degenape.academy/"
+  },
+  "gaming/honeyland": {
+    "url": "https://honey.land/"
+  },
+  "gaming/madbears": {
+    "url": "https://staking.madbears.club/"
+  },
+  "gaming/melee": {
+    "url": "https://alpha.melee.markets/"
+  },
+  "gaming/photofinish": {
+    "url": "https://photofinish.live/"
+  },
+  "gaming/playsolana": {
+    "url": "https://www.playsolana.com/"
+  },
+  "gaming/portals": {
+    "url": "https://theportal.to/"
+  },
+  "gaming/solcasino": {
+    "url": "https://solcasino.io/"
+  },
+  "gaming/staratlas": {
+    "url": "https://staratlas.com/"
+  },
+  "infrastructure/chainlink": {
+    "url": "https://chain.link"
+  },
+  "infrastructure/helium-mobile": {
+    "url": "https://hellohelium.com"
+  },
+  "infrastructure/helius": {
+    "url": "https://www.helius.dev/"
+  },
+  "infrastructure/hivemapper": {
+    "url": "https://hivemapper.com/"
+  },
+  "infrastructure/jito": {
+    "url": "https://jito.network/"
+  },
+  "infrastructure/metaplex": {
+    "url": "https://metaplex.com"
+  },
+  "infrastructure/pyth": {
+    "url": "https://pyth.network/"
+  },
+  "infrastructure/solana": {
+    "url": "https://solana.com/"
+  },
+  "infrastructure/solanamobile": {
+    "url": "https://solanamobile.com/"
+  },
+  "infrastructure/squads": {
+    "url": "https://squads.xyz/"
+  },
+  "infrastructure/switchboard": {
+    "url": "https://switchboard.xyz/"
+  },
+  "infrastructure/triton": {
+    "url": "https://triton.one"
+  },
+  "infrastructure/wormhole": {
+    "url": "https://wormhole.com/"
+  },
+  "nft/aurory": {
+    "url": "https://app.aurory.io"
+  },
+  "nft/citrus": {
+    "url": "https://citrus.famousfoxes.com/"
+  },
+  "nft/claynosaurz": {
+    "url": "https://claynosaurz.com/"
+  },
+  "nft/degods": {
+    "url": "https://degods.com/"
+  },
+  "nft/drip": {
+    "url": "https://drip.haus/"
+  },
+  "nft/famousfoxfederation": {
+    "url": "https://famousfoxes.com"
+  },
+  "nft/madlads": {
+    "url": "https://www.madlads.com/"
+  },
+  "nft/magic-eden": {
+    "url": "https://magiceden.io/solana"
+  },
+  "nft/magiceden": {
+    "url": "https://magiceden.io/solana"
+  },
+  "nft/metaplex": {
+    "url": "https://metaplex.com"
+  },
+  "nft/okaybears": {
+    "url": "https://okaybears.com/"
+  },
+  "nft/phygitals": {
+    "url": "https://www.phygitals.com/"
+  },
+  "nft/sharky": {
+    "url": "https://sharky.fi/"
+  },
+  "nft/smb": {
+    "url": "https://monkedao.io/"
+  },
+  "nft/solanart": {
+    "url": "https://solanart.io/"
+  },
+  "nft/solsea": {
+    "url": "https://solsea.io/"
+  },
+  "nft/staratlas": {
+    "url": "https://staratlas.com/"
+  },
+  "nft/tensor": {
+    "url": "https://www.tensor.trade/"
+  },
+  "nft/underdog": {
+    "url": "https://mint.underdogprotocol.com/"
+  },
+  "nft/y00ts": {
+    "url": "https://degods.com/"
+  },
+  "payments/amppay": {
+    "url": "https://www.getamppay.com/#black-card"
+  },
+  "payments/brale": {
+    "url": "https://brale.xyz"
+  },
+  "payments/bridge": {
+    "url": "https://www.bridge.xyz"
+  },
+  "payments/circle": {
+    "url": "https://www.circle.com/"
+  },
+  "payments/coinflow": {
+    "url": "https://coinflow.cash/"
+  },
+  "payments/crossmint": {
+    "url": "https://www.crossmint.com"
+  },
+  "payments/ethena": {
+    "url": "https://ethena.fi"
+  },
+  "payments/fiserv": {
+    "url": "https://www.fiserv.com"
+  },
+  "payments/helio": {
+    "url": "https://www.hel.io/"
+  },
+  "payments/kast": {
+    "url": "https://www.kast.xyz/solana"
+  },
+  "payments/moonpay": {
+    "url": "https://www.moonpay.com"
+  },
+  "payments/noah": {
+    "url": "https://noah.com/en"
+  },
+  "payments/oobit": {
+    "url": "https://www.oobit.com/crypto-card"
+  },
+  "payments/paxos": {
+    "url": "https://www.paxos.com/"
+  },
+  "payments/pyusd": {
+    "url": "https://www.paxos.com/pyusd"
+  },
+  "payments/solcard": {
+    "url": "https://www.oobit.com/crypto-card"
+  },
+  "payments/sphere": {
+    "url": "https://spherepay.co/"
+  },
+  "payments/tether": {
+    "url": "https://tether.to/en/"
+  },
+  "payments/tiplink": {
+    "url": "https://tiplink.io/"
+  },
+  "payments/usdc": {
+    "url": "https://www.circle.com/usdc"
+  },
+  "platforms/01": {
+    "url": "https://01.xyz/"
+  },
+  "platforms/1inch": {
+    "url": "https://1inch.com/"
+  },
+  "platforms/21shares": {
+    "url": "https://www.21shares.com/"
+  },
+  "platforms/accessprotocol": {
+    "url": "https://hub.accessprotocol.co"
+  },
+  "platforms/ackee-blockchain": {
+    "url": "https://ackee.xyz"
+  },
+  "platforms/adrastea": {
+    "url": "https://app.adrastea.fi/"
+  },
+  "platforms/adrena": {
+    "url": "https://adrena.xyz"
+  },
+  "platforms/agora": {
+    "url": "https://www.agora.finance/"
+  },
+  "platforms/alchemy": {
+    "url": "https://www.alchemy.com"
+  },
+  "platforms/aldrin": {
+    "url": "https://x.com/Aldrin_Exchange"
+  },
+  "platforms/allbridge": {
+    "url": "https://core.allbridge.io"
+  },
+  "platforms/alldomains": {
+    "url": "https://alldomains.id/"
+  },
+  "platforms/allnodes": {
+    "url": "https://www.allnodes.com"
+  },
+  "platforms/alpaca": {
+    "url": "https://alpaca.city"
+  },
+  "platforms/alphaledger": {
+    "url": "https://www.alphaledger.com/"
+  },
+  "platforms/altude": {
+    "url": "https://altude.so/"
+  },
+  "platforms/amp-pay": {
+    "url": "https://www.getamppay.com/#black-card"
+  },
+  "platforms/ample": {
+    "url": "https://solana.ample.money/"
+  },
+  "platforms/amppay": {
+    "url": "https://www.getamppay.com/#black-card"
+  },
+  "platforms/amulet": {
+    "url": "https://amulet.org/"
+  },
+  "platforms/anchorage": {
+    "url": "https://www.anchorage.com"
+  },
+  "platforms/anoma": {
+    "url": "https://anoma.net"
+  },
+  "platforms/ansem-io": {
+    "url": "https://ansem.io"
+  },
+  "platforms/antfun": {
+    "url": "https://ant.fun/sol/"
+  },
+  "platforms/apollo": {
+    "url": "https://www.apollo.com"
+  },
+  "platforms/archer": {
+    "url": "https://www.archer.exchange/"
+  },
+  "platforms/arcium": {
+    "url": "https://arcium.com/"
+  },
+  "platforms/armada": {
+    "url": "https://armada-alliance.com/"
+  },
+  "platforms/artrade": {
+    "url": "https://artrade.app/"
+  },
+  "platforms/asgardfi": {
+    "url": "https://asgardfi.com/"
+  },
+  "platforms/atrix": {
+    "url": "https://app.atrix.finance/liquidity"
+  },
+  "platforms/aurory": {
+    "url": "https://app.aurory.io"
+  },
+  "platforms/avici": {
+    "url": "https://avici.money/"
+  },
+  "platforms/axiom": {
+    "url": "https://axiom.trade/"
+  },
+  "platforms/backedfinance": {
+    "url": "https://backed.fi/"
+  },
+  "platforms/backpack": {
+    "url": "https://backpack.app/"
+  },
+  "platforms/bags": {
+    "url": "https://bags.fm/"
+  },
+  "platforms/banana-gun": {
+    "url": "https://bananagun.io/"
+  },
+  "platforms/banxa": {
+    "url": "https://banxa.com"
+  },
+  "platforms/baskt": {
+    "url": "https://www.baskt.fun/"
+  },
+  "platforms/beezie": {
+    "url": "https://beezie.com"
+  },
+  "platforms/believe": {
+    "url": "https://believe.app"
+  },
+  "platforms/binance": {
+    "url": "https://www.binance.com/"
+  },
+  "platforms/bio": {
+    "url": "https://www.bio.xyz/"
+  },
+  "platforms/bitgo": {
+    "url": "https://www.bitgo.com/"
+  },
+  "platforms/bithumb": {
+    "url": "https://www.bithumb.com"
+  },
+  "platforms/bitstamp": {
+    "url": "https://www.bitstamp.net"
+  },
+  "platforms/blackrock": {
+    "url": "https://www.blackrock.com"
+  },
+  "platforms/blaze": {
+    "url": "https://stake.solblaze.org/"
+  },
+  "platforms/blockworks": {
+    "url": "https://blockworks.co"
+  },
+  "platforms/bloom": {
+    "url": "https://www.bloombot.app/"
+  },
+  "platforms/blueshift": {
+    "url": "https://blueshift.gg/"
+  },
+  "platforms/bonk": {
+    "url": "https://bonkcoin.com"
+  },
+  "platforms/bonkbot": {
+    "url": "https://bonkbot.io/"
+  },
+  "platforms/bonkfun": {
+    "url": "https://bonk.fun/"
+  },
+  "platforms/bonkrewards": {
+    "url": "https://bonkrewards.com/"
+  },
+  "platforms/boop": {
+    "url": "https://boop.fun/"
+  },
+  "platforms/bouncebit": {
+    "url": "https://portal.bouncebit.io"
+  },
+  "platforms/brale": {
+    "url": "https://brale.xyz"
+  },
+  "platforms/brevan-howard": {
+    "url": "https://www.brevanhoward.com"
+  },
+  "platforms/bridge": {
+    "url": "https://www.bridge.xyz"
+  },
+  "platforms/bskt": {
+    "url": "https://www.bskt.fi/"
+  },
+  "platforms/bulktrade": {
+    "url": "https://www.bulk.trade/"
+  },
+  "platforms/burnandclaim": {
+    "url": "https://www.burnandclaim.com"
+  },
+  "platforms/bydfi": {
+    "url": "https://www.bydfi.com/en"
+  },
+  "platforms/byreal": {
+    "url": "https://www.byreal.io/"
+  },
+  "platforms/canary": {
+    "url": "https://www.canary.capital/"
+  },
+  "platforms/candle": {
+    "url": "https://candle.tv"
+  },
+  "platforms/carrot": {
+    "url": "https://deficarrot.com/"
+  },
+  "platforms/cashcity": {
+    "url": "https://www.cashcity.fun/"
+  },
+  "platforms/cashmere": {
+    "url": "https://www.cashmere.finance/"
+  },
+  "platforms/cesto": {
+    "url": "https://cesto.co/"
+  },
+  "platforms/cherry-servers": {
+    "url": "https://www.cherryservers.com"
+  },
+  "platforms/circle": {
+    "url": "https://www.circle.com/"
+  },
+  "platforms/circular": {
+    "url": "https://circular.fi/"
+  },
+  "platforms/citi": {
+    "url": "https://www.citi.com"
+  },
+  "platforms/citrus": {
+    "url": "https://citrus.famousfoxes.com/"
+  },
+  "platforms/claimyoursols": {
+    "url": "https://claimyoursols.app/"
+  },
+  "platforms/claynosaurz": {
+    "url": "https://claynosaurz.com/"
+  },
+  "platforms/clickhouse": {
+    "url": "https://clickhouse.com"
+  },
+  "platforms/clone": {
+    "url": "https://clone.so/"
+  },
+  "platforms/coinbase": {
+    "url": "https://www.coinbase.com/"
+  },
+  "platforms/coinflow": {
+    "url": "https://coinflow.cash/"
+  },
+  "platforms/coinmarketcap": {
+    "url": "https://coinmarketcap.com/"
+  },
+  "platforms/coinshares": {
+    "url": "https://coinshares.com/"
+  },
+  "platforms/collector-crypt": {
+    "url": "https://collectorcrypt.com/"
+  },
+  "platforms/collectorcrypt": {
+    "url": "https://collectorcrypt.com/"
+  },
+  "platforms/cooladdress": {
+    "url": "https://www.address.cool/"
+  },
+  "platforms/cropper": {
+    "url": "https://cropper.finance"
+  },
+  "platforms/crossmint": {
+    "url": "https://www.crossmint.com"
+  },
+  "platforms/crypto-com": {
+    "url": "https://crypto.com"
+  },
+  "platforms/cudis": {
+    "url": "https://www.cudis.xyz/002"
+  },
+  "platforms/cytonic": {
+    "url": "https://www.cytonic.com/"
+  },
+  "platforms/daosdotfun": {
+    "url": "https://www.daos.fun/"
+  },
+  "platforms/debridge": {
+    "url": "https://debridge.finance/"
+  },
+  "platforms/deel": {
+    "url": "https://www.deel.com"
+  },
+  "platforms/defidevcorp": {
+    "url": "https://defidevcorp.com/"
+  },
+  "platforms/defiland": {
+    "url": "https://defiland.app/"
+  },
+  "platforms/defituna": {
+    "url": "https://defituna.com"
+  },
+  "platforms/degenapeacademy": {
+    "url": "https://www.degenape.academy/"
+  },
+  "platforms/degencoinflip": {
+    "url": "https://degencoinflip.com/"
+  },
+  "platforms/degods": {
+    "url": "https://degods.com/"
+  },
+  "platforms/deriverse": {
+    "url": "https://www.deriverse.io/"
+  },
+  "platforms/dfdv": {
+    "url": "https://www.dfdv.com"
+  },
+  "platforms/dflow": {
+    "url": "https://dflow.net/"
+  },
+  "platforms/digitalkidu": {
+    "url": "https://www.digitalkidu.bt/"
+  },
+  "platforms/diversifi": {
+    "url": "https://diversifi.trade/"
+  },
+  "platforms/divvy": {
+    "url": "https://app.divvy.bet/"
+  },
+  "platforms/doma": {
+    "url": "https://app.doma.xyz"
+  },
+  "platforms/domin8": {
+    "url": "https://www.domin8.fun/"
+  },
+  "platforms/doubleup": {
+    "url": "https://www.doubleup.fun"
+  },
+  "platforms/doublezero": {
+    "url": "https://doublezero.xyz"
+  },
+  "platforms/drift": {
+    "url": "https://www.drift.trade/"
+  },
+  "platforms/drip": {
+    "url": "https://drip.haus/"
+  },
+  "platforms/dumpy": {
+    "url": "https://dumpy.fun/"
+  },
+  "platforms/elemental": {
+    "url": "https://elemental.fund/"
+  },
+  "platforms/ensofi": {
+    "url": "https://app.ensofi.xyz"
+  },
+  "platforms/epicentral": {
+    "url": "https://www.epicentrallabs.com/"
+  },
+  "platforms/eternalstakefinance": {
+    "url": "https://www.eternalstakefinance.com/"
+  },
+  "platforms/etherfuse": {
+    "url": "https://www.etherfuse.com/"
+  },
+  "platforms/exoticmarkets": {
+    "url": "https://exotic.markets/"
+  },
+  "platforms/exponent": {
+    "url": "https://www.exponent.finance"
+  },
+  "platforms/famousfoxfederation": {
+    "url": "https://famousfoxes.com"
+  },
+  "platforms/fdl": {
+    "url": "https://www.firstdigitallabs.com/"
+  },
+  "platforms/fireblocks": {
+    "url": "https://www.fireblocks.com"
+  },
+  "platforms/fiserv": {
+    "url": "https://www.fiserv.com"
+  },
+  "platforms/fjordfoundry": {
+    "url": "https://www.fjordfoundry.com/"
+  },
+  "platforms/flash": {
+    "url": "https://flash.trade/"
+  },
+  "platforms/flexlend": {
+    "url": "https://www.lulo.fi"
+  },
+  "platforms/flowmatic": {
+    "url": "https://www.flowmatic.xyz/"
+  },
+  "platforms/fluxbeam": {
+    "url": "https://fluxbeam.xyz/"
+  },
+  "platforms/fluxbot": {
+    "url": "https://fluxbot.xyz/"
+  },
+  "platforms/fogo": {
+    "url": "https://www.fogo.io"
+  },
+  "platforms/forwardindustries": {
+    "url": "https://www.forwardindustries.com/"
+  },
+  "platforms/fragmetric": {
+    "url": "https://fragmetric.xyz/"
+  },
+  "platforms/francium": {
+    "url": "https://francium.io/"
+  },
+  "platforms/franklintempleton": {
+    "url": "https://franklintempleton.com/"
+  },
+  "platforms/frax": {
+    "url": "https://frax.finance/"
+  },
+  "platforms/friktion": {
+    "url": "https://github.com/Friktion-Labs"
+  },
+  "platforms/frodobots": {
+    "url": "https://www.frodobots.com"
+  },
+  "platforms/fuse": {
+    "url": "https://fusewallet.com/"
+  },
+  "platforms/futarchy": {
+    "url": "https://metadao.fi/"
+  },
+  "platforms/futard": {
+    "url": "https://www.futard.io/"
+  },
+  "platforms/galaxy": {
+    "url": "https://www.galaxy.com/"
+  },
+  "platforms/gamma": {
+    "url": "https://gma.fi/"
+  },
+  "platforms/garden": {
+    "url": "https://garden.finance"
+  },
+  "platforms/gate-io": {
+    "url": "https://www.gate.io"
+  },
+  "platforms/gauntlet": {
+    "url": "https://www.gauntlet.xyz/"
+  },
+  "platforms/gemini": {
+    "url": "https://www.gemini.com"
+  },
+  "platforms/gibwork": {
+    "url": "https://gib.work"
+  },
+  "platforms/glam": {
+    "url": "https://www.glam.systems/"
+  },
+  "platforms/glow": {
+    "url": "https://app.glowfinance.xyz/"
+  },
+  "platforms/glow-wallet": {
+    "url": "https://glow.app/"
+  },
+  "platforms/gmgn": {
+    "url": "https://gmgn.ai"
+  },
+  "platforms/gmtrade": {
+    "url": "https://gmxsol.io/"
+  },
+  "platforms/goblingold": {
+    "url": "https://x.com/goblingold_fi"
+  },
+  "platforms/godl": {
+    "url": "https://www.godl.supply/"
+  },
+  "platforms/goki": {
+    "url": "https://goki.so/"
+  },
+  "platforms/goosefx": {
+    "url": "https://www.goosefx.io"
+  },
+  "platforms/gpool": {
+    "url": "https://github.com/gpool-cloud/gpool-staking-ui"
+  },
+  "platforms/graphite": {
+    "url": "https://gpstaking.taiyorobotics.com/"
+  },
+  "platforms/grass": {
+    "url": "https://www.grass.io/"
+  },
+  "platforms/grayscale": {
+    "url": "https://www.grayscale.com/"
+  },
+  "platforms/guano": {
+    "url": "https://www.guanocoin.com/"
+  },
+  "platforms/gum": {
+    "url": "https://x.com/Jupnet"
+  },
+  "platforms/hadeswap": {
+    "url": "https://www.hadeswap.com/"
+  },
+  "platforms/hamiltonlane": {
+    "url": "https://www.hamiltonlane.com"
+  },
+  "platforms/hastra": {
+    "url": "https://www.hastra.io/"
+  },
+  "platforms/haven": {
+    "url": "https://haven.trade/"
+  },
+  "platforms/hawksight": {
+    "url": "https://www.hawkfi.ag/"
+  },
+  "platforms/hedge": {
+    "url": "https://www.hedge.so/"
+  },
+  "platforms/hedgehog": {
+    "url": "https://hedgehog.markets"
+  },
+  "platforms/helio": {
+    "url": "https://www.hel.io/"
+  },
+  "platforms/helium": {
+    "url": "https://www.helium.com/"
+  },
+  "platforms/helius": {
+    "url": "https://www.helius.dev/"
+  },
+  "platforms/honeyland": {
+    "url": "https://honey.land/"
+  },
+  "platforms/hubble": {
+    "url": "https://app.hubbleprotocol.io/"
+  },
+  "platforms/hubra": {
+    "url": "https://hubra.app/"
+  },
+  "platforms/huma": {
+    "url": "https://huma.finance/"
+  },
+  "platforms/humidifi": {
+    "url": "https://humidifi.xyz/"
+  },
+  "platforms/hxro": {
+    "url": "https://app.hxro.finance/"
+  },
+  "platforms/hylo": {
+    "url": "https://hylo.so/"
+  },
+  "platforms/icm": {
+    "url": "https://icm.run/"
+  },
+  "platforms/iloop": {
+    "url": "https://iloop.finance/"
+  },
+  "platforms/infinex": {
+    "url": "https://infinex.xyz/"
+  },
+  "platforms/invariant": {
+    "url": "https://invariant.app/"
+  },
+  "platforms/jet": {
+    "url": "https://jetprotocol.substack.com/"
+  },
+  "platforms/jito": {
+    "url": "https://jito.network/"
+  },
+  "platforms/jpmorgan": {
+    "url": "https://www.jpmorgan.com/"
+  },
+  "platforms/jpool": {
+    "url": "https://jpool.one/"
+  },
+  "platforms/jup": {
+    "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+  },
+  "platforms/jupiter": {
+    "url": "https://jup.ag/"
+  },
+  "platforms/jupiter-exchange": {
+    "url": "https://jup.ag/"
+  },
+  "platforms/jupiter-governance": {
+    "url": "https://vote.jup.ag/"
+  },
+  "platforms/jupiter-launchpad": {
+    "url": "https://lfg.jup.ag/"
+  },
+  "platforms/jupiter-mobile": {
+    "url": "https://jup.ag/mobile"
+  },
+  "platforms/jupiter-offerbook": {
+    "url": "https://offerbook.jup.ag/"
+  },
+  "platforms/jupiter-pm": {
+    "url": "https://jup.ag/prediction"
+  },
+  "platforms/jupiter-wallet": {
+    "url": "https://chromewebstore.google.com/detail/Jupiter%20Wallet/iledlaeogohbilgbfhmbgkgmpplbfboh"
+  },
+  "platforms/kamino": {
+    "url": "https://kamino.com/"
+  },
+  "platforms/kast": {
+    "url": "https://www.kast.xyz/solana"
+  },
+  "platforms/katana": {
+    "url": "https://katana.so/"
+  },
+  "platforms/kineko": {
+    "url": "https://solana.com"
+  },
+  "platforms/kormos": {
+    "url": "https://kormos.fi/"
+  },
+  "platforms/kraken": {
+    "url": "https://www.kraken.com/"
+  },
+  "platforms/kucoin": {
+    "url": "https://www.kucoin.com"
+  },
+  "platforms/kyros": {
+    "url": "https://app.kyros.fi/"
+  },
+  "platforms/lavarage": {
+    "url": "https://app.lavarage.xyz/"
+  },
+  "platforms/layer3": {
+    "url": "https://app.layer3.xyz/"
+  },
+  "platforms/lido": {
+    "url": "https://lido.fi/"
+  },
+  "platforms/lifi": {
+    "url": "https://li.fi"
+  },
+  "platforms/lifinity": {
+    "url": "https://lifinity.io/"
+  },
+  "platforms/ligma": {
+    "url": "https://stake.ligmanode.com/"
+  },
+  "platforms/lince": {
+    "url": "https://lince.finance/"
+  },
+  "platforms/lodesupply": {
+    "url": "https://ore.supply/"
+  },
+  "platforms/lombard": {
+    "url": "https://www.lombard.finance/"
+  },
+  "platforms/loopscale": {
+    "url": "https://loopscale.com/"
+  },
+  "platforms/loyal": {
+    "url": "https://askloyal.com"
+  },
+  "platforms/lpagent": {
+    "url": "https://lpagent.io/"
+  },
+  "platforms/m0": {
+    "url": "https://www.m0.org"
+  },
+  "platforms/m1capital": {
+    "url": "https://m1-capital.com/"
+  },
+  "platforms/madbears": {
+    "url": "https://staking.madbears.club/"
+  },
+  "platforms/madlads": {
+    "url": "https://www.madlads.com/"
+  },
+  "platforms/maestro": {
+    "url": "https://maestrobots.com/"
+  },
+  "platforms/magiceden": {
+    "url": "https://magiceden.io/solana"
+  },
+  "platforms/magiceden-wallet": {
+    "url": "https://wallet.magiceden.io/"
+  },
+  "platforms/magna": {
+    "url": "https://www.magna.so/"
+  },
+  "platforms/manifest": {
+    "url": "https://manifest.trade/"
+  },
+  "platforms/mantle": {
+    "url": "https://app.mantle.xyz/bridge"
+  },
+  "platforms/maple": {
+    "url": "https://www.maple.finance/"
+  },
+  "platforms/marginfi": {
+    "url": "https://www.marginfi.com/"
+  },
+  "platforms/marinade": {
+    "url": "https://marinade.finance/"
+  },
+  "platforms/matcha": {
+    "url": "https://matcha.xyz/matcha-auto"
+  },
+  "platforms/maxbid": {
+    "url": "https://maxbid.pro/trade"
+  },
+  "platforms/mayan": {
+    "url": "https://mayan.finance/"
+  },
+  "platforms/melee": {
+    "url": "https://alpha.melee.markets/"
+  },
+  "platforms/metadao": {
+    "url": "https://metadao.fi/"
+  },
+  "platforms/metaplex": {
+    "url": "https://metaplex.com"
+  },
+  "platforms/metengine": {
+    "url": "https://metengine.xyz"
+  },
+  "platforms/meteora": {
+    "url": "https://meteora.ag/"
+  },
+  "platforms/mintech": {
+    "url": "https://www.mintechbots.com/"
+  },
+  "platforms/mixoor": {
+    "url": "https://mixoor.fun/"
+  },
+  "platforms/moneygram": {
+    "url": "https://www.moneygram.com"
+  },
+  "platforms/moonpay": {
+    "url": "https://www.moonpay.com"
+  },
+  "platforms/moonwalk": {
+    "url": "https://app.moonwalk.fit/"
+  },
+  "platforms/morgan-stanley": {
+    "url": "https://www.morganstanley.com"
+  },
+  "platforms/mysticdao": {
+    "url": "https://mysticdao.io/"
+  },
+  "platforms/native-stake": {
+    "url": "https://solana.com"
+  },
+  "platforms/neutral": {
+    "url": "https://www.app.neutral.trade/"
+  },
+  "platforms/nirvana": {
+    "url": "https://www.nirvana.finance/"
+  },
+  "platforms/noah": {
+    "url": "https://noah.com/en"
+  },
+  "platforms/nodepay": {
+    "url": "https://nodepay.ai/"
+  },
+  "platforms/nodit": {
+    "url": "https://nodit.io"
+  },
+  "platforms/nosana": {
+    "url": "https://app.nosana.io/"
+  },
+  "platforms/nufi": {
+    "url": "https://nu.fi/"
+  },
+  "platforms/okaybears": {
+    "url": "https://okaybears.com/"
+  },
+  "platforms/okx": {
+    "url": "https://web3.okx.com/dex-swap/bridge"
+  },
+  "platforms/omni": {
+    "url": "https://docs.near.org/chain-abstraction/omnibridge/overview"
+  },
+  "platforms/omnipair": {
+    "url": "https://omnipair.fi/"
+  },
+  "platforms/ondo-finance": {
+    "url": "https://ondo.finance/"
+  },
+  "platforms/onre": {
+    "url": "https://www.onre.finance/"
+  },
+  "platforms/oobeprotocol": {
+    "url": "https://www.oobeprotocol.ai/"
+  },
+  "platforms/oobit": {
+    "url": "https://www.oobit.com/crypto-card"
+  },
+  "platforms/openloop": {
+    "url": "https://openloop.so/"
+  },
+  "platforms/openmined": {
+    "url": "https://www.openmined.org"
+  },
+  "platforms/opensea": {
+    "url": "https://opensea.io"
+  },
+  "platforms/orbmarkets": {
+    "url": "https://orbmarkets.io/"
+  },
+  "platforms/orca": {
+    "url": "https://www.orca.so/"
+  },
+  "platforms/orderly": {
+    "url": "https://orderly.network/"
+  },
+  "platforms/ore": {
+    "url": "https://ore.supply/"
+  },
+  "platforms/oresupply": {
+    "url": "https://ore.com/"
+  },
+  "platforms/oro": {
+    "url": "https://app.oro.finance/"
+  },
+  "platforms/pacifica": {
+    "url": "https://app.pacifica.fi/"
+  },
+  "platforms/padre": {
+    "url": "https://trade.padre.gg"
+  },
+  "platforms/pancakeswap": {
+    "url": "https://solana.pancakeswap.finance/"
+  },
+  "platforms/paraswap": {
+    "url": "https://paraswap.io/"
+  },
+  "platforms/parcl": {
+    "url": "https://app.parcl.co/"
+  },
+  "platforms/pathfinders": {
+    "url": "https://pathfinders.gg"
+  },
+  "platforms/paxos": {
+    "url": "https://www.paxos.com/"
+  },
+  "platforms/paypal": {
+    "url": "https://www.paypal.com"
+  },
+  "platforms/perena": {
+    "url": "https://perena.org/"
+  },
+  "platforms/phantom": {
+    "url": "https://phantom.com/"
+  },
+  "platforms/phettagotchi": {
+    "url": "https://pet.phetta.lol"
+  },
+  "platforms/phoenix": {
+    "url": "https://www.phoenix.trade/"
+  },
+  "platforms/photofinish": {
+    "url": "https://photofinish.live/"
+  },
+  "platforms/photon": {
+    "url": "https://photon-sol.tinyastro.io/"
+  },
+  "platforms/phygitals": {
+    "url": "https://www.phygitals.com/"
+  },
+  "platforms/picasso": {
+    "url": "https://www.picasso.network/"
+  },
+  "platforms/piggybank": {
+    "url": "https://www.piggybank.fi/"
+  },
+  "platforms/pipe-network": {
+    "url": "https://www.pipe.network"
+  },
+  "platforms/play-solana": {
+    "url": "https://www.playsolana.com/"
+  },
+  "platforms/playsolana": {
+    "url": "https://www.playsolana.com/"
+  },
+  "platforms/pluto": {
+    "url": "https://pluto.so/"
+  },
+  "platforms/poolparty": {
+    "url": "https://joinpoolparty.io/"
+  },
+  "platforms/port": {
+    "url": "https://mainnet.port.finance/lending"
+  },
+  "platforms/portal-bridge": {
+    "url": "https://portalbridge.com/"
+  },
+  "platforms/portals": {
+    "url": "https://theportal.to/"
+  },
+  "platforms/privacycash": {
+    "url": "https://www.privacycash.org/"
+  },
+  "platforms/privy": {
+    "url": "https://www.privy.io"
+  },
+  "platforms/project0": {
+    "url": "https://www.0.xyz/"
+  },
+  "platforms/psy": {
+    "url": "https://x.com/PsyOptions"
+  },
+  "platforms/pudgy": {
+    "url": "https://pudgypenguins.com/"
+  },
+  "platforms/puffcoin": {
+    "url": "https://staking.puffcoin.fun/"
+  },
+  "platforms/pump-fun": {
+    "url": "https://pump.fun"
+  },
+  "platforms/pumpfun": {
+    "url": "https://pump.fun/board"
+  },
+  "platforms/pumpswap": {
+    "url": "https://swap.pump.fun/"
+  },
+  "platforms/pyra": {
+    "url": "https://www.pyra.fi/"
+  },
+  "platforms/pyth": {
+    "url": "https://pyth.network/"
+  },
+  "platforms/quarry": {
+    "url": "https://app.quarry.so/"
+  },
+  "platforms/quicknode": {
+    "url": "https://www.quicknode.com"
+  },
+  "platforms/rain": {
+    "url": "https://rain.fi/"
+  },
+  "platforms/ratex": {
+    "url": "https://rate-x.io/"
+  },
+  "platforms/raydium": {
+    "url": "https://raydium.io/"
+  },
+  "platforms/realms": {
+    "url": "https://app.realms.today/"
+  },
+  "platforms/reap": {
+    "url": "https://reap.global/"
+  },
+  "platforms/recc": {
+    "url": "https://recc.finance/"
+  },
+  "platforms/refihub": {
+    "url": "https://www.refihub.io/"
+  },
+  "platforms/reflect": {
+    "url": "https://www.reflect.money/"
+  },
+  "platforms/relay": {
+    "url": "https://relay.link/bridge"
+  },
+  "platforms/render": {
+    "url": "https://rendernetwork.com/"
+  },
+  "platforms/render-network": {
+    "url": "https://rendernetwork.com"
+  },
+  "platforms/renzo": {
+    "url": "https://app.renzoprotocol.com/discover"
+  },
+  "platforms/reown": {
+    "url": "https://reown.com"
+  },
+  "platforms/rise": {
+    "url": "https://rise.rich/"
+  },
+  "platforms/robinhood": {
+    "url": "https://robinhood.com/"
+  },
+  "platforms/rockawayx": {
+    "url": "https://rockawayx.com/"
+  },
+  "platforms/runemine": {
+    "url": "https://runemine.com"
+  },
+  "platforms/saber": {
+    "url": "https://claim.saberdao.so/"
+  },
+  "platforms/safepal": {
+    "url": "https://www.safepal.com"
+  },
+  "platforms/samoyedcoin": {
+    "url": "https://samoyedcoin.com"
+  },
+  "platforms/sanctum": {
+    "url": "https://www.sanctum.so/"
+  },
+  "platforms/save": {
+    "url": "https://save.finance/"
+  },
+  "platforms/sec3": {
+    "url": "https://www.sec3.dev"
+  },
+  "platforms/securitize": {
+    "url": "https://www.securitize.io/"
+  },
+  "platforms/seer": {
+    "url": "https://seer.pm/"
+  },
+  "platforms/sendai": {
+    "url": "https://www.sendai.fun"
+  },
+  "platforms/sgforge": {
+    "url": "https://www.sgforge.com/"
+  },
+  "platforms/sharky": {
+    "url": "https://sharky.fi/"
+  },
+  "platforms/sidley": {
+    "url": "https://www.sidley.com"
+  },
+  "platforms/sky": {
+    "url": "https://sky.money/"
+  },
+  "platforms/slabdrop": {
+    "url": "https://slabdrop.io/"
+  },
+  "platforms/smb": {
+    "url": "https://monkedao.io/"
+  },
+  "platforms/smithii": {
+    "url": "https://tools.smithii.io/"
+  },
+  "platforms/sns": {
+    "url": "https://www.sns.id/"
+  },
+  "platforms/societe-generale": {
+    "url": "https://www.societegenerale.com"
+  },
+  "platforms/sodax": {
+    "url": "https://www.sodax.com/"
+  },
+  "platforms/sofi": {
+    "url": "https://www.sofi.com"
+  },
+  "platforms/solana": {
+    "brandKit": "https://solana.com/branding",
+    "url": "https://solana.com"
+  },
+  "platforms/solana-explorer": {
+    "url": "https://explorer.solana.com/"
+  },
+  "platforms/solana-fm": {
+    "url": "https://solana.fm/"
+  },
+  "platforms/solana-playground": {
+    "url": "https://beta.solpg.io"
+  },
+  "platforms/solanabeach": {
+    "url": "https://solanabeach.io/"
+  },
+  "platforms/solanafloor": {
+    "url": "https://solanafloor.com"
+  },
+  "platforms/solanaid": {
+    "url": "https://app.solana.id/"
+  },
+  "platforms/solanamobile": {
+    "url": "https://solanamobile.com/"
+  },
+  "platforms/solanart": {
+    "url": "https://solanart.io/"
+  },
+  "platforms/solanatracker": {
+    "url": "https://www.solanatracker.io/"
+  },
+  "platforms/solayer": {
+    "url": "https://solayer.org/"
+  },
+  "platforms/solcard": {
+    "url": "https://www.oobit.com/crypto-card"
+  },
+  "platforms/solcasino": {
+    "url": "https://solcasino.io/"
+  },
+  "platforms/solflare": {
+    "url": "https://app.solflare.com"
+  },
+  "platforms/solincinerator": {
+    "url": "https://sol-incinerator.com/"
+  },
+  "platforms/solomon": {
+    "url": "https://solomonlabs.org/"
+  },
+  "platforms/solsave": {
+    "url": "https://solsave.me/"
+  },
+  "platforms/solscan": {
+    "url": "https://solscan.io/"
+  },
+  "platforms/solsea": {
+    "url": "https://solsea.io/"
+  },
+  "platforms/solstice": {
+    "url": "https://solstice.finance/"
+  },
+  "platforms/solv": {
+    "url": "https://solv.finance/"
+  },
+  "platforms/sonic": {
+    "url": "https://www.sonic.game/"
+  },
+  "platforms/spdr": {
+    "url": "https://www.spiderswap.io/staking"
+  },
+  "platforms/sphere": {
+    "url": "https://spherepay.co/"
+  },
+  "platforms/spice": {
+    "url": "https://staking.spicecoin.com/"
+  },
+  "platforms/spx6900": {
+    "url": "https://www.spx6900.com"
+  },
+  "platforms/squads": {
+    "url": "https://squads.xyz/"
+  },
+  "platforms/stabble": {
+    "url": "https://app.stabble.org/"
+  },
+  "platforms/stakewiz": {
+    "url": "https://stakewiz.com/"
+  },
+  "platforms/staratlas": {
+    "url": "https://staratlas.com/"
+  },
+  "platforms/state-street": {
+    "url": "https://www.statestreet.com"
+  },
+  "platforms/stonkfun": {
+    "url": "https://www.stonkfun.xyz/"
+  },
+  "platforms/streamflow": {
+    "url": "https://app.streamflow.finance/"
+  },
+  "platforms/stripe": {
+    "url": "https://stripe.com"
+  },
+  "platforms/sunny": {
+    "url": "https://x.com/SunnyAggregator"
+  },
+  "platforms/sunrise": {
+    "url": "https://www.sunrisedefi.com/"
+  },
+  "platforms/superstate": {
+    "url": "https://superstate.com/"
+  },
+  "platforms/superteam-usa": {
+    "url": "https://us.superteam.fun"
+  },
+  "platforms/swissborg": {
+    "url": "https://swissborg.com"
+  },
+  "platforms/switchboard": {
+    "url": "https://switchboard.xyz/"
+  },
+  "platforms/sygnum": {
+    "url": "https://www.sygnum.com/"
+  },
+  "platforms/symmetry": {
+    "url": "https://www.symmetry.fi/"
+  },
+  "platforms/tala": {
+    "url": "https://tala.co/"
+  },
+  "platforms/tender": {
+    "url": "https://tender.cash/"
+  },
+  "platforms/tensor": {
+    "url": "https://www.tensor.trade/"
+  },
+  "platforms/teraswitch": {
+    "url": "https://teraswitch.com"
+  },
+  "platforms/texture": {
+    "url": "https://texture.finance/"
+  },
+  "platforms/the-graph": {
+    "url": "https://thegraph.com/"
+  },
+  "platforms/thevault": {
+    "url": "https://thevault.finance/"
+  },
+  "platforms/threshold": {
+    "url": "https://www.threshold.network/"
+  },
+  "platforms/tibanelabs": {
+    "url": "https://www.tibane.net/"
+  },
+  "platforms/tiplink": {
+    "url": "https://tiplink.io/"
+  },
+  "platforms/titan": {
+    "url": "https://titan.exchange/"
+  },
+  "platforms/tramplin": {
+    "url": "https://tramplin.io/"
+  },
+  "platforms/tribeca": {
+    "url": "https://tribeca.so/gov/"
+  },
+  "platforms/trojan": {
+    "url": "https://trojan.com/"
+  },
+  "platforms/trove": {
+    "url": "https://trovemarkets.com/trade"
+  },
+  "platforms/tuktuk": {
+    "url": "https://www.tuktuk.fun"
+  },
+  "platforms/turbinecash": {
+    "url": "https://turbine.cash/"
+  },
+  "platforms/tuyo": {
+    "url": "https://tuyo.com/card"
+  },
+  "platforms/umbra": {
+    "url": "https://umbraprivacy.com"
+  },
+  "platforms/unclaimedsol": {
+    "url": "https://unclaimedsol.com/"
+  },
+  "platforms/underdog": {
+    "url": "https://mint.underdogprotocol.com/"
+  },
+  "platforms/upbit": {
+    "url": "https://upbit.com/"
+  },
+  "platforms/uprock": {
+    "url": "https://uprock.com/"
+  },
+  "platforms/uxd": {
+    "url": "https://uxd.fi/"
+  },
+  "platforms/vaneck": {
+    "url": "https://www.vaneck.com/"
+  },
+  "platforms/vaultka": {
+    "url": "https://solana.vaultka.com/"
+  },
+  "platforms/vectis": {
+    "url": "https://app.vectis.finance/"
+  },
+  "platforms/visa": {
+    "url": "https://www.visa.com"
+  },
+  "platforms/voltr": {
+    "url": "https://voltr.xyz/"
+  },
+  "platforms/vybe-network": {
+    "url": "https://www.vybenetwork.com"
+  },
+  "platforms/wasabi": {
+    "url": "https://app.wasabi.xyz/"
+  },
+  "platforms/wbtc": {
+    "url": "https://wbtc.network/"
+  },
+  "platforms/westernunion": {
+    "url": "https://www.westernunion.com"
+  },
+  "platforms/whalesmarket": {
+    "url": "https://app.whales.market/"
+  },
+  "platforms/wintermute": {
+    "url": "https://www.wintermute.com/"
+  },
+  "platforms/worldpay": {
+    "url": "https://www.worldpay.com"
+  },
+  "platforms/wormhole": {
+    "url": "https://wormhole.com/"
+  },
+  "platforms/xstocks": {
+    "url": "https://xstocks.com/"
+  },
+  "platforms/y00ts": {
+    "url": "https://degods.com/"
+  },
+  "platforms/yo": {
+    "url": "https://app.yo.xyz/"
+  },
+  "platforms/zelo": {
+    "url": "https://www.zelofi.io/"
+  },
+  "platforms/zenrock": {
+    "url": "https://zenrocklabs.io/"
+  },
+  "platforms/zepz": {
+    "url": "https://zepz.io"
+  },
+  "platforms/zeta": {
+    "url": "https://www.zeta.markets/"
+  },
+  "platforms/zeus": {
+    "url": "https://www.zeusnetwork.xyz"
+  },
+  "platforms/zinc": {
+    "url": "https://zinc.cash"
+  },
+  "platforms/zora": {
+    "url": "https://zora.co/"
+  },
+  "protocols/allbridge": {
+    "url": "https://core.allbridge.io"
+  },
+  "protocols/amppay": {
+    "url": "https://www.getamppay.com/#black-card"
+  },
+  "protocols/arcium": {
+    "url": "https://arcium.com/"
+  },
+  "protocols/axelar": {
+    "url": "https://axelar.network"
+  },
+  "protocols/blaze": {
+    "url": "https://stake.solblaze.org/"
+  },
+  "protocols/bonfida": {
+    "url": "https://www.sns.id"
+  },
+  "protocols/circle": {
+    "url": "https://www.circle.com/"
+  },
+  "protocols/debridge": {
+    "url": "https://debridge.finance/"
+  },
+  "protocols/drift": {
+    "url": "https://www.drift.trade/"
+  },
+  "protocols/exponent": {
+    "url": "https://www.exponent.finance"
+  },
+  "protocols/fragmetric": {
+    "url": "https://fragmetric.xyz/"
+  },
+  "protocols/friktion": {
+    "url": "https://github.com/Friktion-Labs"
+  },
+  "protocols/grass": {
+    "url": "https://www.grass.io/"
+  },
+  "protocols/helio": {
+    "url": "https://www.hel.io/"
+  },
+  "protocols/helium": {
+    "url": "https://www.helium.com/"
+  },
+  "protocols/hubble": {
+    "url": "https://app.hubbleprotocol.io/"
+  },
+  "protocols/hxro": {
+    "url": "https://app.hxro.finance/"
+  },
+  "protocols/jito": {
+    "url": "https://jito.network/"
+  },
+  "protocols/jpool": {
+    "url": "https://jpool.one/"
+  },
+  "protocols/kamino": {
+    "url": "https://kamino.com/"
+  },
+  "protocols/kyros": {
+    "url": "https://app.kyros.fi/"
+  },
+  "protocols/lido": {
+    "url": "https://lido.fi/"
+  },
+  "protocols/lombard": {
+    "url": "https://www.lombard.finance/"
+  },
+  "protocols/loopscale": {
+    "url": "https://loopscale.com/"
+  },
+  "protocols/maple": {
+    "url": "https://www.maple.finance/"
+  },
+  "protocols/marginfi": {
+    "url": "https://www.marginfi.com/"
+  },
+  "protocols/marinade": {
+    "url": "https://marinade.finance/"
+  },
+  "protocols/mayan": {
+    "url": "https://mayan.finance/"
+  },
+  "protocols/metadao": {
+    "url": "https://metadao.fi/"
+  },
+  "protocols/metaplex": {
+    "url": "https://metaplex.com"
+  },
+  "protocols/native-stake": {
+    "url": "https://solana.com"
+  },
+  "protocols/nosana": {
+    "url": "https://app.nosana.io/"
+  },
+  "protocols/ondo-finance": {
+    "url": "https://ondo.finance/"
+  },
+  "protocols/oxygen": {
+    "url": "https://www.oxygen.org/"
+  },
+  "protocols/parcl": {
+    "url": "https://app.parcl.co/"
+  },
+  "protocols/port": {
+    "url": "https://mainnet.port.finance/lending"
+  },
+  "protocols/psy": {
+    "url": "https://x.com/PsyOptions"
+  },
+  "protocols/pyth": {
+    "url": "https://pyth.network/"
+  },
+  "protocols/quarry": {
+    "url": "https://app.quarry.so/"
+  },
+  "protocols/ratex": {
+    "url": "https://rate-x.io/"
+  },
+  "protocols/realms": {
+    "url": "https://app.realms.today/"
+  },
+  "protocols/reflect": {
+    "url": "https://www.reflect.money/"
+  },
+  "protocols/renzo": {
+    "url": "https://app.renzoprotocol.com/discover"
+  },
+  "protocols/sanctum": {
+    "url": "https://www.sanctum.so/"
+  },
+  "protocols/save": {
+    "url": "https://save.finance/"
+  },
+  "protocols/solayer": {
+    "url": "https://solayer.org/"
+  },
+  "protocols/sphere": {
+    "url": "https://spherepay.co/"
+  },
+  "protocols/squads": {
+    "url": "https://squads.xyz/"
+  },
+  "protocols/streamflow": {
+    "url": "https://app.streamflow.finance/"
+  },
+  "protocols/sunny": {
+    "url": "https://x.com/SunnyAggregator"
+  },
+  "protocols/switchboard": {
+    "url": "https://switchboard.xyz/"
+  },
+  "protocols/tensor": {
+    "url": "https://www.tensor.trade/"
+  },
+  "protocols/thevault": {
+    "url": "https://thevault.finance/"
+  },
+  "protocols/tribeca": {
+    "url": "https://tribeca.so/gov/"
+  },
+  "protocols/umbra": {
+    "url": "https://umbraprivacy.com"
+  },
+  "protocols/underdog": {
+    "url": "https://mint.underdogprotocol.com/"
+  },
+  "protocols/uxd": {
+    "url": "https://uxd.fi/"
+  },
+  "protocols/wbtc": {
+    "url": "https://wbtc.network/"
+  },
+  "protocols/wormhole": {
+    "url": "https://wormhole.com/"
+  },
+  "protocols/zeta": {
+    "url": "https://www.zeta.markets/"
+  },
+  "protocols/zeus": {
+    "url": "https://www.zeusnetwork.xyz"
+  },
+  "social/alldomains": {
+    "url": "https://alldomains.id/"
+  },
+  "social/colosseum": {
+    "url": "https://colosseum.org"
+  },
+  "social/gum": {
+    "url": "https://x.com/Jupnet"
+  },
+  "social/layer3": {
+    "url": "https://app.layer3.xyz/"
+  },
+  "social/moonwalk": {
+    "url": "https://app.moonwalk.fit/"
+  },
+  "social/sns": {
+    "url": "https://www.sns.id/"
+  },
+  "social/solanaid": {
+    "url": "https://app.solana.id/"
+  },
+  "social/superteam": {
+    "url": "https://superteam.fun"
+  },
+  "wallets/atomic-wallet": {
+    "url": "https://atomicwallet.io"
+  },
+  "wallets/backpack": {
+    "url": "https://backpack.app/"
+  },
+  "wallets/bitget": {
+    "url": "https://www.bitget.com"
+  },
+  "wallets/brave": {
+    "url": "https://brave.com"
+  },
+  "wallets/coin98": {
+    "url": "https://coin98.com/"
+  },
+  "wallets/coinbase": {
+    "url": "https://www.coinbase.com/"
+  },
+  "wallets/crossmint": {
+    "url": "https://www.crossmint.com"
+  },
+  "wallets/enkrypt": {
+    "url": "https://www.enkrypt.com"
+  },
+  "wallets/exodus": {
+    "brandKit": "https://www.exodus.com/brand",
+    "url": "https://www.exodus.com"
+  },
+  "wallets/fireblocks": {
+    "url": "https://www.fireblocks.com"
+  },
+  "wallets/glow": {
+    "url": "https://app.glowfinance.xyz/"
+  },
+  "wallets/glow-wallet": {
+    "url": "https://glow.app/"
+  },
+  "wallets/imtoken": {
+    "url": "https://token.im"
+  },
+  "wallets/jupiter-mobile": {
+    "url": "https://jup.ag/mobile"
+  },
+  "wallets/jupiter-wallet": {
+    "url": "https://chromewebstore.google.com/detail/Jupiter%20Wallet/iledlaeogohbilgbfhmbgkgmpplbfboh"
+  },
+  "wallets/ledger": {
+    "url": "https://www.ledger.com"
+  },
+  "wallets/magic-eden": {
+    "url": "https://magiceden.io/solana"
+  },
+  "wallets/magiceden-wallet": {
+    "url": "https://wallet.magiceden.io/"
+  },
+  "wallets/metamask": {
+    "url": "https://metamask.io"
+  },
+  "wallets/nightly": {
+    "url": "https://nightly.app"
+  },
+  "wallets/nufi": {
+    "url": "https://nu.fi/"
+  },
+  "wallets/okx": {
+    "url": "https://web3.okx.com/dex-swap/bridge"
+  },
+  "wallets/phantom": {
+    "url": "https://phantom.com/"
+  },
+  "wallets/safepal-wallet": {
+    "url": "https://www.safepal.com"
+  },
+  "wallets/solflare": {
+    "url": "https://app.solflare.com"
+  },
+  "wallets/tiplink": {
+    "url": "https://tiplink.io/"
+  },
+  "wallets/tokenpocket": {
+    "url": "https://www.tokenpocket.pro"
+  },
+  "wallets/trezor": {
+    "url": "https://trezor.io"
+  },
+  "wallets/trust-wallet": {
+    "url": "https://trustwallet.com"
+  },
+  "wallets/walletconnect": {
+    "url": "https://walletconnect.com"
+  },
+  "wallets/xdefi": {
+    "url": "https://www.ctrl.xyz"
+  },
+  "wallets/zengo": {
+    "url": "https://zengo.com"
+  },
+  "wallets/zerion": {
+    "url": "https://zerion.io"
+  }
+}

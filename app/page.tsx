@@ -1,11 +1,7 @@
 import iconsData from "./icons-data.json";
 import { SearchHeader } from "./components/SearchHeader";
-
-interface Icon {
-  name: string;
-  category: string;
-  path: string;
-}
+import type { Icon } from "./lib/icon";
+import { categoryLabel } from "./lib/category-label";
 
 const siteUrl = "https://icons.sol.new";
 
@@ -60,7 +56,7 @@ export default function Home() {
         itemListElement: categories.map((c, i) => ({
           "@type": "ListItem",
           position: i + 1,
-          name: c,
+          name: categoryLabel(c),
           url: siteUrl,
         })),
       },

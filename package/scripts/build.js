@@ -5,6 +5,21 @@ const path = require('path');
 
 const SVG_DIR = path.join(__dirname, '..', 'svg');
 const DIST_DIR = path.join(__dirname, '..', 'dist');
+const META_FILE = path.join(__dirname, '..', 'meta.json');
+
+function loadMeta() {
+  if (!fs.existsSync(META_FILE)) return {};
+  const raw = JSON.parse(fs.readFileSync(META_FILE, 'utf-8'));
+  return raw.icons || raw;
+}
+
+function attachMeta(icon, key, meta) {
+  const rec = meta[key] || meta[icon.name];
+  if (!rec || typeof rec !== 'object') return icon;
+  if (rec.url) icon.url = rec.url;
+  if (rec.brandKit) icon.brandKit = rec.brandKit;
+  return icon;
+}
 
 // Clean and create dist directory
 if (fs.existsSync(DIST_DIR)) {
@@ -13,6 +28,7 @@ if (fs.existsSync(DIST_DIR)) {
 fs.mkdirSync(DIST_DIR, { recursive: true });
 
 // Collect all icons
+const meta = loadMeta();
 const icons = {};
 const categories = fs.readdirSync(SVG_DIR).filter(item => {
   const itemPath = path.join(SVG_DIR, item);
@@ -29,11 +45,11 @@ for (const category of categories) {
     const iconName = file.replace('.svg', '');
     const key = `${category}/${iconName}`;
     
-    icons[key] = {
+    icons[key] = attachMeta({
       name: iconName,
       category,
       svg: svgContent
-    };
+    }, key, meta);
   }
 }
 
@@ -108,6 +124,8 @@ export interface Icon {
   name: string;
   category: string;
   svg: string;
+  url?: string;
+  brandKit?: string;
 }
 
 export type IconKey = ${Object.keys(icons).map(k => `'${k}'`).join(' | ')};
