@@ -71,8 +71,32 @@ function walk() {
   };
 }
 
+function stampCount(relPath, regex, replacement) {
+  const file = path.join(root, relPath);
+  const before = fs.readFileSync(file, "utf8");
+  if (!regex.test(before)) {
+    throw new Error(`Icon-count stamp pattern not found in ${relPath}`);
+  }
+  fs.writeFileSync(file, before.replace(regex, replacement));
+}
+
 const data = walk();
 fs.writeFileSync(outFile, JSON.stringify(data));
+stampCount(
+  path.join("public", "llms.txt"),
+  /(- Icons: )\d+\+?/,
+  `$1${data.count}`
+);
+stampCount(
+  path.join("public", "llms-full.txt"),
+  /(- )~?\d+( unique icons · )\d+( categories)/,
+  `$1${data.count}$2${data.categories.length}$3`
+);
+stampCount(
+  "README.md",
+  /(\*\*Icons:\*\* )\d+( unique)/,
+  `$1${data.count}$2`
+);
 console.log(
   `Wrote ${outFile} — ${data.count} icons, ${data.categories.length} categories`
 );

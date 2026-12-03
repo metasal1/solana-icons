@@ -1,6 +1,6 @@
 {
   "name": "solana-icons",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Open-source icon library for the Solana ecosystem",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -41,7 +41,7 @@
     "url": "https://github.com/metasal1/solana-icons",
     "directory": "package"
   },
-  "homepage": "https://solana-icons.vercel.app",
+  "homepage": "https://icons.sol.new",
   "bugs": {
     "url": "https://github.com/metasal1/solana-icons/issues"
   },

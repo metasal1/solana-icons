@@ -55,7 +55,7 @@ export function SearchHeader({ icons, categories }: SearchHeaderProps) {
             </div>
             <div className="flex items-center gap-3">
               <a 
-                href="https://github.com/metasolbot/solana-icons"
+                href="https://github.com/metasal1/solana-icons"
                 target="_blank"
                 className="px-4 py-2 bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 text-gray-900 dark:text-white rounded-lg text-sm transition flex items-center gap-2"
               >
@@ -143,11 +143,11 @@ export function SearchHeader({ icons, categories }: SearchHeaderProps) {
             <div className="text-center text-gray-500 dark:text-gray-500 text-sm">
               <p>Made for the Solana ecosystem • MIT License</p>
               <p className="mt-2">
-                <a href="https://github.com/metasolbot/solana-icons/issues" target="_blank" className="hover:text-purple-400 transition">
+                <a href="https://github.com/metasal1/solana-icons/issues" target="_blank" className="hover:text-purple-400 transition">
                   Request an icon
                 </a>
                 {' • '}
-                <a href="https://github.com/metasolbot/solana-icons/blob/main/CONTRIBUTING.md" target="_blank" className="hover:text-purple-400 transition">
+                <a href="https://github.com/metasal1/solana-icons/blob/main/CONTRIBUTING.md" target="_blank" className="hover:text-purple-400 transition">
                   Contribute
                 </a>
               </p>
