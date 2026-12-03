@@ -2,9 +2,12 @@
 
 Open-source icon library for the Solana ecosystem.
 
+> **Canonical repository:** https://github.com/metasal1/solana-icons. This is the source for https://icons.sol.new. The `metasolbot/solana-icons` repository tracks this one.
+
 **Live (canonical):** https://icons.sol.new  
 **Worker:** `solana-icons` · Cloudflare OpenNext  
-**Repo:** https://github.com/metasal1/solana-icons
+**Repo:** https://github.com/metasal1/solana-icons  
+**Icons:** 574 unique
 
 > **Deploy is Cloudflare only.** Do not create or link a Vercel project.
 

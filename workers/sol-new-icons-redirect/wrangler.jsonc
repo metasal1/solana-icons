@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sol-new-icons-redirect",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-03",
+  "account_id": "4e8d1e0f981ddd5939a1e74aa536d38b",
+  "workers_dev": false,
+  // Exact /icons and /icons/* only — never sol.new/icons*, which would also match /iconsxyz.
+  // These path routes are more specific than the sol-new Worker's custom domain on sol.new,
+  // and more specific than the www.sol.new/* route, so they take precedence on these paths only.
+  "routes": [
+    { "pattern": "sol.new/icons", "zone_name": "sol.new" },
+    { "pattern": "sol.new/icons/*", "zone_name": "sol.new" },
+    { "pattern": "www.sol.new/icons", "zone_name": "sol.new" },
+    { "pattern": "www.sol.new/icons/*", "zone_name": "sol.new" }
+  ]
+}

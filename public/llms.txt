@@ -5,7 +5,7 @@
 - Site: https://icons.sol.new
 - npm: `npm i solana-icons`
 - License: MIT
-- Icons: 567+ (wallets, DEXes, platforms, protocols, brand)
+- Icons: 574 (wallets, DEXes, platforms, protocols, brand)
 - Includes: Phantom, Solflare, Backpack, Jupiter (jup.ag), BONK, pump.fun, FOMO, Raydium, Orca, Kamino, QuickNode, Alchemy
 - GitHub: https://github.com/metasal1/solana-icons
 - Source extras: Solana Foundation ecosystem-data company assets

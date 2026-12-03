@@ -2,17 +2,19 @@ import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import iconsData from "./icons-data.json";
 
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"] });
 
 const siteUrl = "https://icons.sol.new";
 const GA_ID = "G-L014ZQRPKS";
+const iconCount: number = iconsData.count;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Solana Icons — free SVG and PNG logos (Phantom, Jupiter, BONK, pump.fun)",
+  title: `Solana Icons — ${iconCount} free SVG and PNG logos (Phantom, Jupiter, BONK, pump.fun)`,
   description:
-    "Open-source Solana icon library. 567+ free SVG and PNG downloads: Phantom, Solflare, Backpack, Jupiter, BONK, pump.fun, FOMO, Raydium, Orca, and 500 more wallets, DEXes, and ecosystem brands.",
+    `Open-source Solana icon library. ${iconCount} free SVG and PNG downloads: Phantom, Solflare, Backpack, Jupiter, BONK, pump.fun, FOMO, Raydium, Orca, and more wallets, DEXes, and ecosystem brands.`,
   keywords: [
     "Solana icons",
     "Solana SVG",
@@ -30,9 +32,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Metasal", url: "https://metasal.xyz" }],
   openGraph: {
-    title: "Solana Icons — 567+ free SVG & PNG logos",
+    title: `Solana Icons — ${iconCount} free SVG & PNG logos`,
     description:
-      "Phantom, Jupiter, BONK, pump.fun, Backpack, Solflare, FOMO and 500+ more. Download as image.",
+      `Phantom, Jupiter, BONK, pump.fun, Backpack, Solflare, FOMO and ${iconCount} ecosystem logos. Download as image.`,
     type: "website",
     url: siteUrl,
     siteName: "Solana Icons",
@@ -49,9 +51,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Solana Icons — 567+ free SVG & PNG logos",
+    title: `Solana Icons — ${iconCount} free SVG & PNG logos`,
     description:
-      "Phantom, Jupiter, BONK, pump.fun, Backpack, Solflare, FOMO and 500+ more.",
+      `Phantom, Jupiter, BONK, pump.fun, Backpack, Solflare, FOMO and ${iconCount} ecosystem logos.`,
     images: [
       {
         url: "/images/opengraph.png?v=4",
