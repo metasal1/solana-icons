@@ -8,7 +8,7 @@ Open-source icon library for Solana projects. Free SVG and PNG downloads. MIT li
 - Worker: `solana-icons` · https://solana-icons.gm-4e8.workers.dev
 - Package: npm `solana-icons`
 - Repo: https://github.com/metasal1/solana-icons
-- 574 unique icons · 11 categories
+- 611 unique icons · 11 categories
 
 ## Notable logos
 
