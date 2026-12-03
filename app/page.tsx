@@ -1,6 +1,6 @@
 import iconsData from "./icons-data.json";
 import { SearchHeader } from "./components/SearchHeader";
-import type { Icon } from "./lib/icon";
+import type { Icon } from "./lib/icon-type";
 import { categoryLabel } from "./lib/category-label";
 
 const siteUrl = "https://icons.sol.new";

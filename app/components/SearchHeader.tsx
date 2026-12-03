@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { IconGrid } from './IconGrid';
-import type { Icon } from '../lib/icon';
+import type { Icon } from '../lib/icon-type';
 import { categoryLabel } from '../lib/category-label';
 
 interface SearchHeaderProps {
