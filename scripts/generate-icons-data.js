@@ -13,6 +13,32 @@ const root = process.cwd();
 const svgDir = path.join(root, "package", "svg");
 const outFile = path.join(root, "app", "icons-data.json");
 
+const CATEGORY_LABELS = { nft: "NFT", dexes: "DEXes" };
+
+function categoryLabel(category) {
+  const key = String(category || "").toLowerCase();
+  if (CATEGORY_LABELS[key]) return CATEGORY_LABELS[key];
+  if (!category) return category;
+  return category.charAt(0).toUpperCase() + category.slice(1);
+}
+
+function loadMeta() {
+  const metaFile = path.join(root, "package", "meta.json");
+  if (!fs.existsSync(metaFile)) return {};
+  const raw = JSON.parse(fs.readFileSync(metaFile, "utf8"));
+  return raw.icons || raw;
+}
+
+function attachMeta(icon, meta) {
+  const rec = meta[`${icon.category}/${icon.name}`] || meta[icon.name];
+  if (!rec || typeof rec !== "object") return icon;
+  const out = { ...icon };
+  if (rec.url) out.url = rec.url;
+  if (rec.brandKit) out.brandKit = rec.brandKit;
+  return out;
+}
+
+
 function normalizeName(name) {
   return name.toLowerCase().replace(/[-_]/g, "");
 }
@@ -81,6 +107,8 @@ function stampCount(relPath, regex, replacement) {
 }
 
 const data = walk();
+const meta = loadMeta();
+data.icons = data.icons.map((icon) => attachMeta(icon, meta));
 fs.writeFileSync(outFile, JSON.stringify(data));
 stampCount(
   path.join("public", "llms.txt"),
@@ -97,6 +125,16 @@ stampCount(
   /(\*\*Icons:\*\* )\d+( unique)/,
   `$1${data.count}$2`
 );
+{
+  const file = path.join(root, "public", "llms-full.txt");
+  const before = fs.readFileSync(file, "utf8");
+  const labels = data.categories.map(categoryLabel).join(", ");
+  const after = before.replace(/(## Categories\n\n)[^\n]+/, `$1${labels}`);
+  if (after === before) {
+    throw new Error("Category label stamp pattern not found in public/llms-full.txt");
+  }
+  fs.writeFileSync(file, after);
+}
 console.log(
   `Wrote ${outFile} — ${data.count} icons, ${data.categories.length} categories`
 );

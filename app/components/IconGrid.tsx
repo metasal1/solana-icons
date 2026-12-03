@@ -1,12 +1,8 @@
 'use client';
 
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
-
-interface Icon {
-  name: string;
-  category: string;
-  path: string;
-}
+import type { Icon } from '../lib/icon';
+import { categoryLabel } from '../lib/category-label';
 
 function extractEmbeddedImageBlob(svg: string): Blob | null {
   const m = svg.match(/data:image\/(png|jpeg|jpg|webp);base64,([A-Za-z0-9+/=\s]+)/i);
@@ -395,7 +391,31 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
                 )}
               </div>
               <h3 className="text-lg font-semibold text-gray-900 dark:text-white">{selectedIcon.name}</h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400 capitalize">{selectedIcon.category}</p>
+              <p className="text-sm text-gray-500 dark:text-gray-400">{categoryLabel(selectedIcon.category)}</p>
+              {(selectedIcon.url || selectedIcon.brandKit) && (
+                <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
+                  {selectedIcon.url && (
+                    <a
+                      href={selectedIcon.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-purple-600 dark:text-purple-400 hover:underline"
+                    >
+                      Official site ↗
+                    </a>
+                  )}
+                  {selectedIcon.brandKit && (
+                    <a
+                      href={selectedIcon.brandKit}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-purple-600 dark:text-purple-400 hover:underline"
+                    >
+                      Brand kit ↗
+                    </a>
+                  )}
+                </div>
+              )}
               <p className="text-xs text-gray-400 dark:text-gray-500 mt-1 tabular-nums">{positionLabel} · ← →</p>
             </div>
 

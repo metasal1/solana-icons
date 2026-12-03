@@ -1,6 +1,6 @@
 {
   "name": "solana-icons",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Open-source icon library for the Solana ecosystem",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
