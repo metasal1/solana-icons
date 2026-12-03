@@ -1,13 +1,1 @@
-<svg width="1080" height="1080" viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_936_9722)">
-<rect width="1080" height="1080" rx="78" fill="#EF3B2B"/>
-<path d="M291.693 1005.95L108 597.896H639.449V198.258L889.047 597.896L947.941 198.258L1256.43 1134.95L291.693 1005.95Z" fill="black"/>
-<path d="M758.404 665.442C857.376 670.993 934.045 739.043 929.648 817.437L571.238 797.335C575.635 718.941 659.432 659.891 758.404 665.442Z" fill="white"/>
-<circle cx="756.21" cy="736.487" r="78.1922" transform="rotate(3.21015 756.21 736.487)" fill="black"/>
-</g>
-<defs>
-<clipPath id="clip0_936_9722">
-<rect width="1080" height="1080" rx="78" fill="white"/>
-</clipPath>
-</defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" fill="none" viewBox="0 0 1080 1080"><g clip-path="url(#a)"><rect width="1080" height="1080" fill="#ef3b2b" rx="78"/><path fill="#000" d="M291.693 1005.95 108 597.896h531.449V198.258l249.598 399.638 58.894-399.638 308.489 936.692z"/><path fill="#fff" d="M758.404 665.442c98.972 5.551 175.641 73.601 171.244 151.995l-358.41-20.102c4.397-78.394 88.194-137.444 187.166-131.893"/><circle cx="756.21" cy="736.487" r="78.192" fill="#000" transform="rotate(3.21 756.21 736.487)"/></g><defs><clipPath id="a"><rect width="1080" height="1080" fill="#fff" rx="78"/></clipPath></defs></svg>
