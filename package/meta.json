@@ -36,9 +36,6 @@
   "dexes/1inch": {
     "url": "https://1inch.com/"
   },
-  "dexes/aldrin": {
-    "url": "https://x.com/Aldrin_Exchange"
-  },
   "dexes/bonkfun": {
     "url": "https://bonk.fun/"
   },
@@ -64,7 +61,7 @@
     "url": "https://invariant.app/"
   },
   "dexes/jup": {
-    "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+    "url": "https://jup.ag/"
   },
   "dexes/jupiter": {
     "url": "https://jup.ag/"
@@ -253,7 +250,7 @@
     "url": "https://degods.com/"
   },
   "payments/amppay": {
-    "url": "https://www.getamppay.com/#black-card"
+    "url": "https://www.getamppay.com/"
   },
   "payments/brale": {
     "url": "https://brale.xyz"
@@ -339,9 +336,6 @@
   "platforms/alchemy": {
     "url": "https://www.alchemy.com"
   },
-  "platforms/aldrin": {
-    "url": "https://x.com/Aldrin_Exchange"
-  },
   "platforms/allbridge": {
     "url": "https://core.allbridge.io"
   },
@@ -361,13 +355,13 @@
     "url": "https://altude.so/"
   },
   "platforms/amp-pay": {
-    "url": "https://www.getamppay.com/#black-card"
+    "url": "https://www.getamppay.com/"
   },
   "platforms/ample": {
     "url": "https://solana.ample.money/"
   },
   "platforms/amppay": {
-    "url": "https://www.getamppay.com/#black-card"
+    "url": "https://www.getamppay.com/"
   },
   "platforms/amulet": {
     "url": "https://amulet.org/"
@@ -777,9 +771,6 @@
   "platforms/gmtrade": {
     "url": "https://gmxsol.io/"
   },
-  "platforms/goblingold": {
-    "url": "https://x.com/goblingold_fi"
-  },
   "platforms/godl": {
     "url": "https://www.godl.supply/"
   },
@@ -803,9 +794,6 @@
   },
   "platforms/guano": {
     "url": "https://www.guanocoin.com/"
-  },
-  "platforms/gum": {
-    "url": "https://x.com/Jupnet"
   },
   "platforms/hadeswap": {
     "url": "https://www.hadeswap.com/"
@@ -883,7 +871,7 @@
     "url": "https://jpool.one/"
   },
   "platforms/jup": {
-    "url": "https://jup.ag/?ref=f6y1ryr2snn3"
+    "url": "https://jup.ag/"
   },
   "platforms/jupiter": {
     "url": "https://jup.ag/"
@@ -1081,7 +1069,7 @@
     "url": "https://okaybears.com/"
   },
   "platforms/okx": {
-    "url": "https://web3.okx.com/dex-swap/bridge"
+    "url": "https://www.okx.com"
   },
   "platforms/omni": {
     "url": "https://docs.near.org/chain-abstraction/omnibridge/overview"
@@ -1211,9 +1199,6 @@
   },
   "platforms/project0": {
     "url": "https://www.0.xyz/"
-  },
-  "platforms/psy": {
-    "url": "https://x.com/PsyOptions"
   },
   "platforms/pudgy": {
     "url": "https://pudgypenguins.com/"
@@ -1456,9 +1441,6 @@
   "platforms/stripe": {
     "url": "https://stripe.com"
   },
-  "platforms/sunny": {
-    "url": "https://x.com/SunnyAggregator"
-  },
   "platforms/sunrise": {
     "url": "https://www.sunrisedefi.com/"
   },
@@ -1625,7 +1607,7 @@
     "url": "https://core.allbridge.io"
   },
   "protocols/amppay": {
-    "url": "https://www.getamppay.com/#black-card"
+    "url": "https://www.getamppay.com/"
   },
   "protocols/arcium": {
     "url": "https://arcium.com/"
@@ -1729,9 +1711,6 @@
   "protocols/port": {
     "url": "https://mainnet.port.finance/lending"
   },
-  "protocols/psy": {
-    "url": "https://x.com/PsyOptions"
-  },
   "protocols/pyth": {
     "url": "https://pyth.network/"
   },
@@ -1767,9 +1746,6 @@
   },
   "protocols/streamflow": {
     "url": "https://app.streamflow.finance/"
-  },
-  "protocols/sunny": {
-    "url": "https://x.com/SunnyAggregator"
   },
   "protocols/switchboard": {
     "url": "https://switchboard.xyz/"
@@ -1809,9 +1785,6 @@
   },
   "social/colosseum": {
     "url": "https://colosseum.org"
-  },
-  "social/gum": {
-    "url": "https://x.com/Jupnet"
   },
   "social/layer3": {
     "url": "https://app.layer3.xyz/"
@@ -1893,7 +1866,7 @@
     "url": "https://nu.fi/"
   },
   "wallets/okx": {
-    "url": "https://web3.okx.com/dex-swap/bridge"
+    "url": "https://www.okx.com"
   },
   "wallets/phantom": {
     "url": "https://phantom.com/"

@@ -129,11 +129,11 @@ stampCount(
   const file = path.join(root, "public", "llms-full.txt");
   const before = fs.readFileSync(file, "utf8");
   const labels = data.categories.map(categoryLabel).join(", ");
-  const after = before.replace(/(## Categories\n\n)[^\n]+/, `$1${labels}`);
-  if (after === before) {
+  const categoryRe = /(## Categories\n\n)[^\n]+/;
+  if (!categoryRe.test(before)) {
     throw new Error("Category label stamp pattern not found in public/llms-full.txt");
   }
-  fs.writeFileSync(file, after);
+  fs.writeFileSync(file, before.replace(categoryRe, `$1${labels}`));
 }
 console.log(
   `Wrote ${outFile} — ${data.count} icons, ${data.categories.length} categories`
