@@ -60,36 +60,46 @@ if (fs.existsSync(WEBP_DIR)) {
   }
 }
 
-// Generate CommonJS index
-const cjsExports = Object.entries(icons).map(([key, icon]) => {
-  const varName = key.replace(/[^a-zA-Z0-9]/g, '_');
-  return `exports.${varName} = ${JSON.stringify(icon)};`;
-}).join('\n');
+// One data module with a single copy of each icon object.
+// Named exports and the icons record share the same object references,
+// and CJS/ESM wrappers both load that one file instead of inlining twice.
+const named = {};
+for (const [key, icon] of Object.entries(icons)) {
+  named[key.replace(/[^a-zA-Z0-9]/g, '_')] = icon;
+}
+
+const dataModule = `// Generated file - do not edit
+const icons = ${JSON.stringify(icons)};
+const categories = ${JSON.stringify(categories)};
+const webpIcons = ${JSON.stringify(webpIcons)};
+const named = {};
+for (const key of Object.keys(icons)) {
+  named[key.replace(/[^a-zA-Z0-9]/g, '_')] = icons[key];
+}
+module.exports = { named, icons, categories, webpIcons };
+`;
+fs.writeFileSync(path.join(DIST_DIR, 'data.js'), dataModule);
 
 const cjsIndex = `// Generated file - do not edit
-${cjsExports}
-
-exports.icons = ${JSON.stringify(icons, null, 2)};
-exports.categories = ${JSON.stringify(categories)};
-exports.webpIcons = ${JSON.stringify(webpIcons)};
+const { named, icons, categories, webpIcons } = require('./data.js');
+Object.assign(exports, named);
+exports.icons = icons;
+exports.categories = categories;
+exports.webpIcons = webpIcons;
 `;
-
 fs.writeFileSync(path.join(DIST_DIR, 'index.js'), cjsIndex);
 
-// Generate ES Module index
-const esmExports = Object.entries(icons).map(([key, icon]) => {
-  const varName = key.replace(/[^a-zA-Z0-9]/g, '_');
-  return `export const ${varName} = ${JSON.stringify(icon)};`;
-}).join('\n');
+const esmNamed = Object.keys(named)
+  .map((varName) => `export const ${varName} = named.${varName};`)
+  .join('\n');
 
 const esmIndex = `// Generated file - do not edit
-${esmExports}
+import { createRequire } from 'module';
+const { named, icons, categories, webpIcons } = createRequire(import.meta.url)('./data.js');
+${esmNamed}
 
-export const icons = ${JSON.stringify(icons, null, 2)};
-export const categories = ${JSON.stringify(categories)};
-export const webpIcons = ${JSON.stringify(webpIcons)};
+export { icons, categories, webpIcons };
 `;
-
 fs.writeFileSync(path.join(DIST_DIR, 'index.mjs'), esmIndex);
 
 // Generate TypeScript definitions
@@ -122,4 +132,4 @@ export declare const webpIcons: Record<string, WebpIcon>;
 fs.writeFileSync(path.join(DIST_DIR, 'index.d.ts'), tsInterface);
 
 console.log(`✅ Built ${Object.keys(icons).length} icons across ${categories.length} categories`);
-console.log(`📦 Output: dist/index.js, dist/index.mjs, dist/index.d.ts`);
+console.log(`📦 Output: dist/data.js, dist/index.js, dist/index.mjs, dist/index.d.ts`);

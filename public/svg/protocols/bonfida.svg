@@ -1,14 +1,1 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M11.7769 3.31274H12.2363V7.43381H11.7769V3.31274ZM7.80266 14.0985L8.04424 14.4917L4.56266 16.5759L4.32581 16.1874L7.80266 14.0985ZM16.2627 14.1696L16.0258 14.5628L19.5595 16.6801L19.7963 16.2917L16.2627 14.1696Z" fill="#5F60C7"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M7.73657 9.64533L11.9997 7.2627L16.2629 9.64533V14.3584L11.9997 16.7363L7.73657 14.3584V9.64533ZM8.21025 9.85374L11.9997 7.73637L15.7893 9.85374V14.0412L12.0045 16.2627L8.21025 14.0412V9.85374Z" fill="url(#paint0_linear_328_23965)"/>
-<path d="M11.7675 11.863H12.227V20.8631H11.7675V11.863Z" fill="#8081EE"/>
-<path d="M12.2837 11.862L12.047 12.2505L4.22644 7.77416L4.46328 7.38574L12.2837 11.862Z" fill="#8081EE"/>
-<path d="M11.7631 11.862L11.9999 12.2505L19.8156 7.77416L19.5788 7.38574L11.7631 11.862Z" fill="#8081EE"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M3.94739 7.52369L12 3L20.0527 7.52369V16.481L12 21L3.94739 16.481V7.52369ZM4.42108 7.73684L12 3.47368L19.5789 7.73684V16.2632L12 20.5262L4.42108 16.2632V7.73684Z" fill="#8081EE"/>
-<defs>
-<linearGradient id="paint0_linear_328_23965" x1="14.0576" y1="1.25354" x2="5.64532" y2="20.3423" gradientUnits="userSpaceOnUse">
-<stop stop-color="#86E0E9"/>
-<stop offset="1" stop-color="#259AC1"/>
-</linearGradient>
-</defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path fill="#5f60c7" d="M11.777 3.313h.46v4.12h-.46zM7.803 14.098l.241.394-3.481 2.084-.237-.389zm8.46.072-.237.393 3.534 2.117.236-.388z"/><path fill="url(#a)" fill-rule="evenodd" d="M7.737 9.645 12 7.263l4.263 2.382v4.713L12 16.736l-4.263-2.378zm.473.209L12 7.736l3.79 2.118v4.187l-3.785 2.222L8.21 14.04z" clip-rule="evenodd"/><path fill="#8081ee" d="M11.768 11.863h.459v9h-.46z"/><path fill="#8081ee" d="m12.284 11.862-.237.389-7.82-4.477.236-.388z"/><path fill="#8081ee" d="m11.763 11.862.237.389 7.816-4.477-.237-.388z"/><path fill="#8081ee" fill-rule="evenodd" d="M3.947 7.524 12 3l8.053 4.524v8.957L12 21l-8.053-4.519zm.474.213L12 3.474l7.579 4.263v8.526L12 20.526l-7.579-4.263z" clip-rule="evenodd"/><defs><linearGradient id="a" x1="14.058" x2="5.645" y1="1.254" y2="20.342" gradientUnits="userSpaceOnUse"><stop stop-color="#86e0e9"/><stop offset="1" stop-color="#259ac1"/></linearGradient></defs></svg>
