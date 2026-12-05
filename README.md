@@ -11,6 +11,13 @@ Open-source icon library for the Solana ecosystem.
 
 > **Deploy is Cloudflare only.** Do not create or link a Vercel project.
 
+## Deep links
+
+Every icon has a shareable page at `https://icons.sol.new/icon/<category>/<name>`, for example
+`/icon/wallets/phantom` or `/icon/dexes/jupiter`. `/icon/<name>` redirects to the canonical URL.
+Each page has its own title, canonical URL and Open Graph card (generated at build time by
+`scripts/generate-icon-og.py` into the git-ignored `public/og/`). All icon pages are in `sitemap.xml`.
+
 ## Dev
 
 ```bash
@@ -41,6 +48,7 @@ npm run build:package
 | `npm run build:cf` | OpenNext build only |
 | `node package/scripts/scrape-and-categorize.js` | Jupiter platform-list + categories |
 | `node scripts/generate-icons-data.js` | Static icon metadata for Workers |
+| `python3 scripts/generate-icon-og.py` | Per-icon OG cards into `public/og/` (run by build) |
 
 ## License
 

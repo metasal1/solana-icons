@@ -4,119 +4,8 @@ import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import type { Icon } from '../lib/icon-type';
 import { categoryLabel } from '../lib/category-label';
 
-function extractEmbeddedImageBlob(svg: string): Blob | null {
-  const m = svg.match(/data:image\/(png|jpeg|jpg|webp);base64,([A-Za-z0-9+/=\s]+)/i);
-  if (!m) return null;
-  const mime = m[1].toLowerCase() === 'jpg' ? 'image/jpeg' : `image/${m[1].toLowerCase()}`;
-  const b64 = m[2].replace(/\s/g, '');
-  try {
-    const bin = atob(b64);
-    const bytes = new Uint8Array(bin.length);
-    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    return new Blob([bytes], { type: mime === 'image/webp' ? 'image/png' : mime });
-  } catch {
-    return null;
-  }
-}
-
-function prepareSvgForRaster(svg: string, size: number): string {
-  let out = svg.trim();
-  if (!out.includes('xmlns=')) {
-    out = out.replace(/<svg\b/, '<svg xmlns="http://www.w3.org/2000/svg"');
-  }
-  if (/\swidth=/.test(out) || /\sheight=/.test(out)) {
-    out = out.replace(/\swidth="[^"]*"/, ` width="${size}"`).replace(/\sheight="[^"]*"/, ` height="${size}"`);
-    if (!/\swidth=/.test(out)) out = out.replace(/<svg\b/, `<svg width="${size}"`);
-    if (!/\sheight=/.test(out)) out = out.replace(/<svg\b/, `<svg height="${size}"`);
-  } else {
-    out = out.replace(/<svg\b/, `<svg width="${size}" height="${size}"`);
-  }
-  return out;
-}
-
-async function svgToPngBlob(
-  svg: string,
-  size: number,
-  background: 'transparent' | 'white' | 'dark' = 'transparent'
-): Promise<Blob | null> {
-  const canvas = document.createElement('canvas');
-  canvas.width = size;
-  canvas.height = size;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return null;
-  if (background === 'white') {
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(0, 0, size, size);
-  } else if (background === 'dark') {
-    ctx.fillStyle = '#0a0a0a';
-    ctx.fillRect(0, 0, size, size);
-  }
-
-  const embedded = extractEmbeddedImageBlob(svg);
-  const srcBlob =
-    embedded ||
-    new Blob([prepareSvgForRaster(svg, size)], { type: 'image/svg+xml;charset=utf-8' });
-  const url = URL.createObjectURL(srcBlob);
-
-  return new Promise((resolve) => {
-    const img = new Image();
-    img.onload = () => {
-      try {
-        const scale = Math.min(size / img.width, size / img.height);
-        const w = img.width * scale;
-        const h = img.height * scale;
-        ctx.drawImage(img, (size - w) / 2, (size - h) / 2, w, h);
-        canvas.toBlob((blob) => {
-          URL.revokeObjectURL(url);
-          resolve(blob);
-        }, 'image/png');
-      } catch {
-        URL.revokeObjectURL(url);
-        resolve(null);
-      }
-    };
-    img.onerror = () => {
-      URL.revokeObjectURL(url);
-      resolve(null);
-    };
-    img.src = url;
-  });
-}
-
-async function downloadAsImage(blob: Blob, filename: string) {
-  const file = new File([blob], filename, { type: blob.type || 'image/png' });
-  const nav = navigator as Navigator & {
-    canShare?: (data: ShareData) => boolean;
-    share?: (data: ShareData) => Promise<void>;
-  };
-  try {
-    if (nav.canShare && nav.share && nav.canShare({ files: [file] })) {
-      await nav.share({ files: [file], title: filename });
-      return;
-    }
-  } catch {
-    /* fall through */
-  }
-  const url = URL.createObjectURL(file);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = filename;
-  a.type = file.type;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1500);
-}
-
-function downloadSvgFile(svg: string, name: string) {
-  const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
-  void downloadAsImage(blob, `${name}.svg`);
-}
-
-async function fetchSvg(path: string): Promise<string> {
-  const res = await fetch(path);
-  return res.text();
-}
+import { svgToPngBlob, downloadAsImage, downloadSvgFile, fetchSvg } from '../lib/svg-utils';
+import { iconHref } from '../lib/icon-slug';
 
 function LazyIcon({ icon, onClick }: { icon: Icon; onClick: () => void }) {
   const [isVisible, setIsVisible] = useState(false);
@@ -205,7 +94,17 @@ function LazyIcon({ icon, onClick }: { icon: Icon; onClick: () => void }) {
         </div>
       </div>
       <div className="mt-1.5 px-0.5">
-        <span className="text-[10px] text-gray-600 dark:text-gray-400 truncate block">{icon.name}</span>
+        <a
+          href={iconHref(icon)}
+          onClick={(e) => {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+            e.preventDefault();
+            onClick();
+          }}
+          className="text-[10px] text-gray-600 dark:text-gray-400 truncate block hover:text-purple-500"
+        >
+          {icon.name}
+        </a>
       </div>
     </div>
   );
@@ -219,6 +118,10 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
   const [pngBg, setPngBg] = useState<'transparent' | 'white' | 'dark'>('transparent');
   const [downloading, setDownloading] = useState<'svg' | 'png' | null>(null);
 
+  const [linkCopied, setLinkCopied] = useState(false);
+  // True when the current modal owns a history entry we pushed (so Close can go back).
+  const pushedRef = useRef(false);
+
   const selectedIcon = selectedIndex !== null ? icons[selectedIndex] : null;
 
   const openModal = useCallback(
@@ -226,6 +129,13 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
       const idx = icons.findIndex((i) => i.path === icon.path);
       setSelectedIndex(idx >= 0 ? idx : 0);
       setSelectedSvg('');
+      setLinkCopied(false);
+      if (!pushedRef.current) {
+        window.history.pushState(null, '', iconHref(icon));
+        pushedRef.current = true;
+      } else {
+        window.history.replaceState(null, '', iconHref(icon));
+      }
       if (icon.path) {
         try {
           setSelectedSvg(await fetchSvg(icon.path));
@@ -238,12 +148,14 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
   );
 
   const loadAtIndex = useCallback(
-    async (idx: number) => {
+    async (idx: number, updateUrl = true) => {
       if (idx < 0 || idx >= icons.length) return;
       setSelectedIndex(idx);
       setSelectedSvg('');
       setCopied(false);
+      setLinkCopied(false);
       const icon = icons[idx];
+      if (icon && updateUrl) window.history.replaceState(null, '', iconHref(icon));
       if (icon?.path) {
         try {
           setSelectedSvg(await fetchSvg(icon.path));
@@ -265,11 +177,42 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
     void loadAtIndex((selectedIndex + 1) % icons.length);
   }, [selectedIndex, icons.length, loadAtIndex]);
 
-  const closeModal = useCallback(() => {
+  const resetModal = useCallback(() => {
     setSelectedIndex(null);
     setSelectedSvg('');
     setCopied(false);
+    setLinkCopied(false);
   }, []);
+
+  const closeModal = useCallback(() => {
+    if (pushedRef.current) {
+      // Pop the deep-link history entry; the popstate handler below resets the modal.
+      pushedRef.current = false;
+      window.history.back();
+    }
+    resetModal();
+  }, [resetModal]);
+
+  // Browser back/forward: keep the modal in sync with the URL.
+  useEffect(() => {
+    const onPop = () => {
+      const m = window.location.pathname.match(/^\/icon\/([^/]+)\/([^/]+)\/?$/);
+      if (!m) {
+        pushedRef.current = false;
+        resetModal();
+        return;
+      }
+      const category = decodeURIComponent(m[1]);
+      const name = decodeURIComponent(m[2]);
+      const idx = icons.findIndex((i) => i.category === category && i.name === name);
+      if (idx >= 0) {
+        pushedRef.current = true;
+        void loadAtIndex(idx, false);
+      }
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, [icons, resetModal, loadAtIndex]);
 
   useEffect(() => {
     if (selectedIndex === null) return;
@@ -293,6 +236,13 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
     await navigator.clipboard.writeText(svg);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
+  };
+
+  const copyLink = async () => {
+    if (!selectedIcon) return;
+    await navigator.clipboard.writeText(`${window.location.origin}${iconHref(selectedIcon)}`);
+    setLinkCopied(true);
+    setTimeout(() => setLinkCopied(false), 2000);
   };
 
   const onDownloadSvg = () => {
@@ -488,6 +438,22 @@ export function IconGrid({ icons }: { icons: Icon[] }) {
             >
               {copied ? 'Copied SVG' : 'Copy SVG'}
             </button>
+
+            <div className="grid grid-cols-2 gap-2 mt-2">
+              <button
+                type="button"
+                onClick={copyLink}
+                className="px-4 py-2.5 bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 text-gray-800 dark:text-white rounded-lg text-sm font-medium"
+              >
+                {linkCopied ? 'Copied link' : 'Copy link'}
+              </button>
+              <a
+                href={iconHref(selectedIcon)}
+                className="px-4 py-2.5 bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 text-gray-800 dark:text-white rounded-lg text-sm font-medium text-center"
+              >
+                Open page ↗
+              </a>
+            </div>
           </div>
         </div>
       )}
