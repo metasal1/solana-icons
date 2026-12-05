@@ -16,6 +16,11 @@
 - Copy SVG or download SVG code
 - Install package for app usage
 
+## Deep links
+
+Every icon has its own page: `https://icons.sol.new/icon/<category>/<name>` (e.g. https://icons.sol.new/icon/wallets/phantom).
+The short form `https://icons.sol.new/icon/<name>` redirects to the canonical URL (first category wins if a name exists in several).
+
 ## Key URLs
 
 - https://icons.sol.new/

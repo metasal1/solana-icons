@@ -41,3 +41,7 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Generated per-icon OG cards (scripts/generate-icon-og.py)
+/public/og/
+__pycache__/

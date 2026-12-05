@@ -36,6 +36,7 @@ Brand, Core, DEXes, Gaming, Infrastructure, NFT, Payments, Platforms, Protocols,
 
 - Search + category filters
 - Modal prev/next
+- Deep link per icon: `/icon/{category}/{name}` (e.g. `/icon/wallets/phantom`); `/icon/{name}` redirects to it
 - Download as PNG image (128/256/512, clear/white/dark)
 - Copy SVG / SVG code
 
@@ -44,6 +45,7 @@ Brand, Core, DEXes, Gaming, Infrastructure, NFT, Payments, Platforms, Protocols,
 - SVG: `/svg/{category}/{name}.svg`
 - Do not burst-download the whole tree
 - OG: `/images/opengraph.png`
+- Icon page: `/icon/{category}/{name}` (per-icon OG card at `/og/{category}/{name}.jpg`); all listed in `/sitemap.xml`
 
 ## Contribute
 

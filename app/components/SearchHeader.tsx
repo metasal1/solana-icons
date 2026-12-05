@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { IconGrid } from './IconGrid';
 import type { Icon } from '../lib/icon-type';
 import { categoryLabel } from '../lib/category-label';
@@ -13,6 +13,15 @@ interface SearchHeaderProps {
 export function SearchHeader({ icons, categories }: SearchHeaderProps) {
   const [search, setSearch] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+
+  // Support /?q=phantom and /?category=wallets (also advertised via the SearchAction in JSON-LD).
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
+    const cat = params.get('category');
+    if (q) setSearch(q);
+    if (cat && categories.includes(cat)) setSelectedCategory(cat);
+  }, [categories]);
 
   const filteredIcons = useMemo(() => {
     let filtered = icons;
