@@ -13,7 +13,7 @@ const root = process.cwd();
 const svgDir = path.join(root, "package", "svg");
 const outFile = path.join(root, "app", "icons-data.json");
 
-const CATEGORY_LABELS = { nft: "NFT", dexes: "DEXes" };
+const CATEGORY_LABELS = { nft: "NFT", dexes: "DEXes", decommissioned: "Decommissioned" };
 
 function categoryLabel(category) {
   const key = String(category || "").toLowerCase();
@@ -51,7 +51,7 @@ function walk() {
   const categories = fs
     .readdirSync(svgDir)
     .filter((item) => fs.statSync(path.join(svgDir, item)).isDirectory())
-    .sort();
+    .sort((a, b) => (a === "decommissioned" ? 1 : b === "decommissioned" ? -1 : a.localeCompare(b)));
 
   const byCat = {};
   for (const category of categories) {
