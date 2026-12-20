@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -20,7 +21,7 @@ SVG_ROOT = ROOT / "package" / "svg"
 OUT_ROOT = ROOT / "public" / "og"
 W, H = 1200, 630
 
-LABELS = {"nft": "NFT", "dexes": "DEXes"}
+LABELS = {"nft": "NFT", "dexes": "DEXes", "decommissioned": "Decommissioned"}
 
 
 def label(cat: str) -> str:
@@ -55,6 +56,8 @@ def fit_text(draw, text, max_w, start, weight):
 
 
 def main() -> int:
+    if OUT_ROOT.exists():
+        shutil.rmtree(OUT_ROOT)
     data = json.loads(DATA.read_text())
     bg = background()
     sol = base.render_svg(base.SOLANA_MARK, 40)

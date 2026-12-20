@@ -33,7 +33,7 @@ const icons = {};
 const categories = fs.readdirSync(SVG_DIR).filter(item => {
   const itemPath = path.join(SVG_DIR, item);
   return fs.statSync(itemPath).isDirectory();
-});
+}).sort((a, b) => (a === "decommissioned" ? 1 : b === "decommissioned" ? -1 : a.localeCompare(b)));
 
 for (const category of categories) {
   const categoryPath = path.join(SVG_DIR, category);

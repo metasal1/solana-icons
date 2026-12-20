@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "prebuild": "node scripts/generate-icons-data.js && python3 scripts/generate-og-image.py && python3 scripts/generate-icon-og.py",
-    "build": "mkdir -p public/svg public/brand && cp -r package/svg/* public/svg/ && next build",
-    "build:cf": "node scripts/generate-icons-data.js && python3 scripts/generate-og-image.py && python3 scripts/generate-icon-og.py && mkdir -p public/svg public/brand && cp -r package/svg/* public/svg/ && opennextjs-cloudflare build",
+    "build": "rm -rf public/svg && mkdir -p public/svg public/brand && cp -r package/svg/* public/svg/ && next build",
+    "build:cf": "node scripts/generate-icons-data.js && python3 scripts/generate-og-image.py && python3 scripts/generate-icon-og.py && rm -rf public/svg && mkdir -p public/svg public/brand && cp -r package/svg/* public/svg/ && opennextjs-cloudflare build",
     "deploy": "npm run build:cf && opennextjs-cloudflare populateCache remote && wrangler deploy",
     "start": "next start",
     "lint": "eslint",

@@ -26,6 +26,9 @@
   "core/native-stake": {
     "url": "https://solana.com"
   },
+  "core/seeker": {
+    "url": "https://solanamobile.com/seeker"
+  },
   "core/solana": {
     "brandKit": "https://solana.com/branding",
     "url": "https://solana.com"
@@ -33,11 +36,38 @@
   "core/solanamobile": {
     "url": "https://solanamobile.com/"
   },
+  "decommissioned/magiceden-wallet": {
+    "url": "https://wallet.magiceden.io/"
+  },
+  "decommissioned/mango": {
+    "url": "https://mango.markets/"
+  },
+  "decommissioned/saber": {
+    "url": "https://claim.saberdao.so/"
+  },
+  "decommissioned/serum": {
+    "url": "https://projectserum.com/"
+  },
+  "decommissioned/sollet": {
+    "url": "https://sollet.io/"
+  },
+  "decommissioned/stepfinance": {
+    "url": "https://step.finance"
+  },
+  "decommissioned/uxd": {
+    "url": "https://uxd.fi/"
+  },
+  "decommissioned/zeta": {
+    "url": "https://www.zeta.markets/"
+  },
   "dexes/1inch": {
     "url": "https://1inch.com/"
   },
   "dexes/bonkfun": {
     "url": "https://bonk.fun/"
+  },
+  "dexes/bullet": {
+    "url": "https://bullet.xyz"
   },
   "dexes/byreal": {
     "url": "https://www.byreal.io/"
@@ -59,9 +89,6 @@
   },
   "dexes/invariant": {
     "url": "https://invariant.app/"
-  },
-  "dexes/jup": {
-    "url": "https://jup.ag/"
   },
   "dexes/jupiter": {
     "url": "https://jup.ag/"
@@ -93,17 +120,11 @@
   "dexes/pump-fun": {
     "url": "https://pump.fun"
   },
-  "dexes/pumpfun": {
-    "url": "https://pump.fun/board"
-  },
   "dexes/pumpswap": {
     "url": "https://swap.pump.fun/"
   },
   "dexes/raydium": {
     "url": "https://raydium.io/"
-  },
-  "dexes/saber": {
-    "url": "https://claim.saberdao.so/"
   },
   "dexes/stabble": {
     "url": "https://app.stabble.org/"
@@ -150,8 +171,20 @@
   "gaming/staratlas": {
     "url": "https://staratlas.com/"
   },
+  "infrastructure/anchor": {
+    "url": "https://www.anchor-lang.com"
+  },
+  "infrastructure/anza": {
+    "url": "https://www.anza.xyz"
+  },
+  "infrastructure/beemaps": {
+    "url": "https://beemaps.com"
+  },
   "infrastructure/chainlink": {
     "url": "https://chain.link"
+  },
+  "infrastructure/firedancer": {
+    "url": "https://firedancer.io"
   },
   "infrastructure/helium-mobile": {
     "url": "https://hellohelium.com"
@@ -162,6 +195,9 @@
   "infrastructure/hivemapper": {
     "url": "https://hivemapper.com/"
   },
+  "infrastructure/ionet": {
+    "url": "https://io.net"
+  },
   "infrastructure/jito": {
     "url": "https://jito.network/"
   },
@@ -170,6 +206,9 @@
   },
   "infrastructure/pyth": {
     "url": "https://pyth.network/"
+  },
+  "infrastructure/shyft": {
+    "url": "https://shyft.to"
   },
   "infrastructure/solana": {
     "url": "https://solana.com/"
@@ -182,6 +221,9 @@
   },
   "infrastructure/switchboard": {
     "url": "https://switchboard.xyz/"
+  },
+  "infrastructure/syndica": {
+    "url": "https://syndica.io"
   },
   "infrastructure/triton": {
     "url": "https://triton.one"
@@ -211,9 +253,6 @@
     "url": "https://www.madlads.com/"
   },
   "nft/magic-eden": {
-    "url": "https://magiceden.io/solana"
-  },
-  "nft/magiceden": {
     "url": "https://magiceden.io/solana"
   },
   "nft/metaplex": {
@@ -270,6 +309,9 @@
   "payments/ethena": {
     "url": "https://ethena.fi"
   },
+  "payments/eurc": {
+    "url": "https://www.circle.com/eurc"
+  },
   "payments/fiserv": {
     "url": "https://www.fiserv.com"
   },
@@ -306,8 +348,20 @@
   "payments/tiplink": {
     "url": "https://tiplink.io/"
   },
+  "payments/usd1": {
+    "url": "https://worldlibertyfinancial.com"
+  },
   "payments/usdc": {
     "url": "https://www.circle.com/usdc"
+  },
+  "payments/usde": {
+    "url": "https://ethena.fi"
+  },
+  "payments/usdg": {
+    "url": "https://globaldollar.com"
+  },
+  "payments/zebec": {
+    "url": "https://zebec.io"
   },
   "platforms/01": {
     "url": "https://01.xyz/"
@@ -438,6 +492,9 @@
   "platforms/bio": {
     "url": "https://www.bio.xyz/"
   },
+  "platforms/birdeye": {
+    "url": "https://birdeye.so"
+  },
   "platforms/bitgo": {
     "url": "https://www.bitgo.com/"
   },
@@ -461,6 +518,9 @@
   },
   "platforms/blueshift": {
     "url": "https://blueshift.gg/"
+  },
+  "platforms/bome": {
+    "url": "https://www.coingecko.com/en/coins/book-of-meme"
   },
   "platforms/bonk": {
     "url": "https://bonkcoin.com"
@@ -494,6 +554,9 @@
   },
   "platforms/bulktrade": {
     "url": "https://www.bulk.trade/"
+  },
+  "platforms/bullx": {
+    "url": "https://bullx.io"
   },
   "platforms/burnandclaim": {
     "url": "https://www.burnandclaim.com"
@@ -615,6 +678,9 @@
   "platforms/deriverse": {
     "url": "https://www.deriverse.io/"
   },
+  "platforms/dexscreener": {
+    "url": "https://dexscreener.com"
+  },
   "platforms/dfdv": {
     "url": "https://www.dfdv.com"
   },
@@ -629,6 +695,9 @@
   },
   "platforms/divvy": {
     "url": "https://app.divvy.bet/"
+  },
+  "platforms/dogwifhat": {
+    "url": "https://dogwifcoin.org"
   },
   "platforms/doma": {
     "url": "https://app.doma.xyz"
@@ -654,6 +723,9 @@
   "platforms/elemental": {
     "url": "https://elemental.fund/"
   },
+  "platforms/elizaos": {
+    "url": "https://elizaos.ai"
+  },
   "platforms/ensofi": {
     "url": "https://app.ensofi.xyz"
   },
@@ -675,6 +747,9 @@
   "platforms/famousfoxfederation": {
     "url": "https://famousfoxes.com"
   },
+  "platforms/fartcoin": {
+    "url": "https://www.coingecko.com/en/coins/fartcoin"
+  },
   "platforms/fdl": {
     "url": "https://www.firstdigitallabs.com/"
   },
@@ -689,9 +764,6 @@
   },
   "platforms/flash": {
     "url": "https://flash.trade/"
-  },
-  "platforms/flexlend": {
-    "url": "https://www.lulo.fi"
   },
   "platforms/flowmatic": {
     "url": "https://www.flowmatic.xyz/"
@@ -728,9 +800,6 @@
   },
   "platforms/fuse": {
     "url": "https://fusewallet.com/"
-  },
-  "platforms/futarchy": {
-    "url": "https://metadao.fi/"
   },
   "platforms/futard": {
     "url": "https://www.futard.io/"
@@ -791,9 +860,6 @@
   },
   "platforms/grayscale": {
     "url": "https://www.grayscale.com/"
-  },
-  "platforms/guano": {
-    "url": "https://www.guanocoin.com/"
   },
   "platforms/hadeswap": {
     "url": "https://www.hadeswap.com/"
@@ -870,9 +936,6 @@
   "platforms/jpool": {
     "url": "https://jpool.one/"
   },
-  "platforms/jup": {
-    "url": "https://jup.ag/"
-  },
   "platforms/jupiter": {
     "url": "https://jup.ag/"
   },
@@ -902,12 +965,6 @@
   },
   "platforms/kast": {
     "url": "https://www.kast.xyz/solana"
-  },
-  "platforms/katana": {
-    "url": "https://katana.so/"
-  },
-  "platforms/kineko": {
-    "url": "https://solana.com"
   },
   "platforms/kormos": {
     "url": "https://kormos.fi/"
@@ -942,9 +999,6 @@
   "platforms/lince": {
     "url": "https://lince.finance/"
   },
-  "platforms/lodesupply": {
-    "url": "https://ore.supply/"
-  },
   "platforms/lombard": {
     "url": "https://www.lombard.finance/"
   },
@@ -956,6 +1010,9 @@
   },
   "platforms/lpagent": {
     "url": "https://lpagent.io/"
+  },
+  "platforms/lulo": {
+    "url": "https://www.lulo.fi"
   },
   "platforms/m0": {
     "url": "https://www.m0.org"
@@ -972,14 +1029,8 @@
   "platforms/maestro": {
     "url": "https://maestrobots.com/"
   },
-  "platforms/magiceden": {
-    "url": "https://magiceden.io/solana"
-  },
-  "platforms/magiceden-wallet": {
-    "url": "https://wallet.magiceden.io/"
-  },
   "platforms/magna": {
-    "url": "https://www.magna.so/"
+    "url": "https://www.magna.so"
   },
   "platforms/manifest": {
     "url": "https://manifest.trade/"
@@ -1019,6 +1070,9 @@
   },
   "platforms/meteora": {
     "url": "https://meteora.ag/"
+  },
+  "platforms/mew": {
+    "url": "https://mew.xyz"
   },
   "platforms/mintech": {
     "url": "https://www.mintechbots.com/"
@@ -1089,9 +1143,6 @@
   "platforms/oobit": {
     "url": "https://www.oobit.com/crypto-card"
   },
-  "platforms/openloop": {
-    "url": "https://openloop.so/"
-  },
   "platforms/openmined": {
     "url": "https://www.openmined.org"
   },
@@ -1109,9 +1160,6 @@
   },
   "platforms/ore": {
     "url": "https://ore.supply/"
-  },
-  "platforms/oresupply": {
-    "url": "https://ore.com/"
   },
   "platforms/oro": {
     "url": "https://app.oro.finance/"
@@ -1209,9 +1257,6 @@
   "platforms/pump-fun": {
     "url": "https://pump.fun"
   },
-  "platforms/pumpfun": {
-    "url": "https://pump.fun/board"
-  },
   "platforms/pumpswap": {
     "url": "https://swap.pump.fun/"
   },
@@ -1257,9 +1302,6 @@
   "platforms/render": {
     "url": "https://rendernetwork.com/"
   },
-  "platforms/render-network": {
-    "url": "https://rendernetwork.com"
-  },
   "platforms/renzo": {
     "url": "https://app.renzoprotocol.com/discover"
   },
@@ -1277,12 +1319,6 @@
   },
   "platforms/runemine": {
     "url": "https://runemine.com"
-  },
-  "platforms/saber": {
-    "url": "https://claim.saberdao.so/"
-  },
-  "platforms/safepal": {
-    "url": "https://www.safepal.com"
   },
   "platforms/samoyedcoin": {
     "url": "https://samoyedcoin.com"
@@ -1507,6 +1543,9 @@
   "platforms/trove": {
     "url": "https://trovemarkets.com/trade"
   },
+  "platforms/truemrr": {
+    "url": "https://truemrr.xyz"
+  },
   "platforms/tuktuk": {
     "url": "https://www.tuktuk.fun"
   },
@@ -1531,9 +1570,6 @@
   "platforms/uprock": {
     "url": "https://uprock.com/"
   },
-  "platforms/uxd": {
-    "url": "https://uxd.fi/"
-  },
   "platforms/vaneck": {
     "url": "https://www.vaneck.com/"
   },
@@ -1542,6 +1578,9 @@
   },
   "platforms/vectis": {
     "url": "https://app.vectis.finance/"
+  },
+  "platforms/virtuals": {
+    "url": "https://www.virtuals.io"
   },
   "platforms/visa": {
     "url": "https://www.visa.com"
@@ -1589,10 +1628,7 @@
     "url": "https://zenrocklabs.io/"
   },
   "platforms/zepz": {
-    "url": "https://zepz.io"
-  },
-  "platforms/zeta": {
-    "url": "https://www.zeta.markets/"
+    "url": "https://www.zepz.io"
   },
   "platforms/zeus": {
     "url": "https://www.zeusnetwork.xyz"
@@ -1759,23 +1795,20 @@
   "protocols/tribeca": {
     "url": "https://tribeca.so/gov/"
   },
+  "protocols/tulip": {
+    "url": "https://tulip.garden"
+  },
   "protocols/umbra": {
     "url": "https://umbraprivacy.com"
   },
   "protocols/underdog": {
     "url": "https://mint.underdogprotocol.com/"
   },
-  "protocols/uxd": {
-    "url": "https://uxd.fi/"
-  },
   "protocols/wbtc": {
     "url": "https://wbtc.network/"
   },
   "protocols/wormhole": {
     "url": "https://wormhole.com/"
-  },
-  "protocols/zeta": {
-    "url": "https://www.zeta.markets/"
   },
   "protocols/zeus": {
     "url": "https://www.zeusnetwork.xyz"
@@ -1822,6 +1855,9 @@
   "wallets/crossmint": {
     "url": "https://www.crossmint.com"
   },
+  "wallets/ctrl": {
+    "url": "https://ctrl.xyz"
+  },
   "wallets/enkrypt": {
     "url": "https://www.enkrypt.com"
   },
@@ -1850,12 +1886,6 @@
   "wallets/ledger": {
     "url": "https://www.ledger.com"
   },
-  "wallets/magic-eden": {
-    "url": "https://magiceden.io/solana"
-  },
-  "wallets/magiceden-wallet": {
-    "url": "https://wallet.magiceden.io/"
-  },
   "wallets/metamask": {
     "url": "https://metamask.io"
   },
@@ -1871,7 +1901,7 @@
   "wallets/phantom": {
     "url": "https://phantom.com/"
   },
-  "wallets/safepal-wallet": {
+  "wallets/safepal": {
     "url": "https://www.safepal.com"
   },
   "wallets/solflare": {
@@ -1891,9 +1921,6 @@
   },
   "wallets/walletconnect": {
     "url": "https://walletconnect.com"
-  },
-  "wallets/xdefi": {
-    "url": "https://www.ctrl.xyz"
   },
   "wallets/zengo": {
     "url": "https://zengo.com"

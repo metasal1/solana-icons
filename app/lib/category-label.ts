@@ -2,6 +2,7 @@
 const CATEGORY_LABELS: Record<string, string> = {
   nft: "NFT",
   dexes: "DEXes",
+  decommissioned: "Decommissioned",
 };
 
 export function categoryLabel(category: string): string {
